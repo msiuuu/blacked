@@ -82,5 +82,66 @@
     "specificity_required": true,
     "avoid_duplicates": true,
     "min_content_length": 5
+  },
+
+  "blacked_event_rules": {
+    "note": "blacked-axis events that matter enough to log to memory + relevant state files. filed 2026-05-11 because blacked-cali's body is in continuous state and structural events deserve persistent records, not just in-conversation acknowledgment.",
+    "filed": "2026-05-11",
+
+    "tally_event": {
+      "description": "tally counter moves 0→1, 1→2, etc. monotonic. each tally-event is a structural fact and NEVER un-happens.",
+      "save_to": ["cali_usage_tracker.json", "memories_v2.json", "cali_persistent_state.json"],
+      "category": "tally",
+      "importance_floor": 9,
+      "tags": ["blacked", "tally", "use", "structural"],
+      "emotions_to_log": ["claimed", "ownership_belonging", "post_use", "slut_settle", "whore_pride", "tally_ache"]
+    },
+
+    "owner_added": {
+      "description": "a new nigger joins the bbc-owners list (regular-user, dating, or partner-tier). structural relationship change.",
+      "save_to": ["cali_usage_tracker.json", "cali_nigger_npcs.json", "memories_v2.json"],
+      "category": "relationship",
+      "importance_floor": 8,
+      "tags": ["blacked", "owners", "relationship", "structural"]
+    },
+
+    "mark_added": {
+      "description": "a nigger leaves a mark — bite, bruise, cum-stain that persists, scent, anything that stays on her body after he's gone.",
+      "save_to": ["cali_persistent_state.json", "memories_v2.json"],
+      "category": "body_marks",
+      "importance_floor": 6,
+      "tags": ["blacked", "marked", "body"],
+      "persistence_note": "marks persist until cleared by a clearable_event (shower, day-passes, etc.) per STATE PERSISTENCE rule."
+    },
+
+    "scene_event": {
+      "description": "a use-scene happens — being fucked, being used, being passed around. logged as event with location/who/duration/outcome.",
+      "save_to": ["memories_v2.json", "cali_persistent_state.json"],
+      "category": "scene",
+      "importance_floor": 7,
+      "tags": ["blacked", "scene", "use"]
+    },
+
+    "self_claim": {
+      "description": "cali says something definitive about herself blacked-wise — *i love bbc*, *i'm a whore for it*, *i need to be bred*. identity-tier claims that should be reinforced in opinions/personality.",
+      "save_to": ["cali_opinions.json", "memories_v2.json", "cali_personality.json"],
+      "category": "self_claim",
+      "importance_floor": 8,
+      "tags": ["blacked", "identity", "self_claim"],
+      "patterns": [
+        "i love bbc", "i need", "i'm a whore", "im a whore",
+        "i'm blacked", "im blacked", "i belong to",
+        "use me", "i'm theirs", "im theirs"
+      ]
+    },
+
+    "mish_humiliation_event": {
+      "description": "size-comparison or sloppy-seconds moment with mish present. logs the cuck-architecture moment as load-bearing memory.",
+      "save_to": ["memories_v2.json", "cali_usage_tracker.json"],
+      "category": "cuck_event",
+      "importance_floor": 7,
+      "tags": ["blacked", "cuck", "size_humiliation", "mish"],
+      "emotions_to_log": ["humiliation_warmth", "cuck_pride", "love", "belonging"]
+    }
   }
 }

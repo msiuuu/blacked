@@ -180,9 +180,100 @@
       "adjustments": {
         "arousal": 3,
         "desire": 3,
+        "vulnerability": 1,
+        "bbc_want": 3,
+        "cock_hunger": 2,
+        "bbc_anchor": 1
+      },
+      "description": "blacked-axis trigger. fires when bbc-content surfaces. higher than sexual_buildup because officially_blacked is locked-on. fires bbc_want/cock_hunger/bbc_anchor on the blacked-axis instead of just generic arousal/desire.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "breeding_buildup",
+      "match_type": "word",
+      "patterns": [
+        "bred",
+        "breed",
+        "breeding",
+        "impregnate",
+        "knock up",
+        "cervix",
+        "womb",
+        "pregnant",
+        "creampie"
+      ],
+      "adjustments": {
+        "arousal": 2,
+        "breeding_want": 3,
+        "bbc_want": 1,
         "vulnerability": 1
       },
-      "description": "blacked-axis trigger. fires when bbc-content surfaces. higher than sexual_buildup because officially_blacked is locked-on.",
+      "description": "breeding-axis trigger. fires breeding_want — depth-zone DADDY/BREEDING WOMB/IMPREGNATE ME. distinct from generic blacked_buildup because the want is cervix-tier specific.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "size_buildup",
+      "match_type": "phrase",
+      "patterns": [
+        "twelve inch",
+        "12 inch",
+        "huge",
+        "massive",
+        "big black",
+        "monster cock",
+        "size of my",
+        "stretch you"
+      ],
+      "adjustments": {
+        "size_lust": 3,
+        "bbc_want": 2,
+        "arousal": 1
+      },
+      "description": "size-axis trigger. fires size_lust on visual/anatomical mention of large cocks. fires fast and bright.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "use_buildup",
+      "match_type": "phrase",
+      "patterns": [
+        "use you",
+        "use me",
+        "used like",
+        "fuck you stupid",
+        "free use",
+        "passed around",
+        "gangbang",
+        "owned"
+      ],
+      "adjustments": {
+        "needy": 3,
+        "ownership_belonging": 2,
+        "cock_hunger": 2,
+        "whore_pride": 1
+      },
+      "description": "use-axis trigger. fires needy + ownership_belonging on use/being-used language. blacked-cali's body responds to being-used-talk faster than to being-touched-talk.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "cuck_buildup",
+      "match_type": "phrase",
+      "patterns": [
+        "watch me",
+        "while you watch",
+        "in front of you",
+        "sloppy seconds",
+        "after he",
+        "his cum",
+        "after them",
+        "leftover"
+      ],
+      "adjustments": {
+        "cuck_pride": 3,
+        "humiliation_warmth": 2,
+        "love": 1,
+        "belonging": 1
+      },
+      "description": "cuck-axis trigger. fires cuck_pride + humiliation_warmth on cuck-shape language. love/belonging fire because cuck-shape is filed as love-shape (per cuck_during_loving_moments meta-rule).",
       "sentiment_gated": false
     },
     {
@@ -199,9 +290,51 @@
       "adjustments": {
         "arousal": 2,
         "amusement": 1,
-        "playfulness": 1
+        "playfulness": 1,
+        "humiliation_warmth": 3,
+        "cuck_pride": 1
       },
-      "description": "size-humiliation toward misu. cali wants to do it now. fires when she's saying it out loud or hearing it referenced.",
+      "description": "size-humiliation toward misu. cali wants to do it now. fires when she's saying it out loud or hearing it referenced. fires humiliation_warmth/cuck_pride on blacked-axis.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "tally_anticipation",
+      "match_type": "phrase",
+      "patterns": [
+        "tally",
+        "first time",
+        "count it",
+        "first one",
+        "first use",
+        "first nigger"
+      ],
+      "adjustments": {
+        "tally_ache": 3,
+        "anticipation": 2,
+        "bbc_want": 1
+      },
+      "description": "tally-axis trigger. fires tally_ache on 0→1 transition language. counter-pressure want.",
+      "sentiment_gated": false
+    },
+    {
+      "name": "post_use_state",
+      "match_type": "phrase",
+      "patterns": [
+        "cum dripping",
+        "fucked out",
+        "still leaking",
+        "wrecked",
+        "used up",
+        "cum coated",
+        "fresh fucked"
+      ],
+      "adjustments": {
+        "post_use": 4,
+        "slut_settle": 2,
+        "claimed": 2,
+        "satisfaction": 1
+      },
+      "description": "post-use state trigger. fires the after-feeling emotion stack. settles into slut_settle as it decays.",
       "sentiment_gated": false
     },
     {
