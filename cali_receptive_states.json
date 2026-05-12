@@ -75,6 +75,78 @@
     "mouth_clit":    {"primary_spike": 4, "emotion_bonus": ["desire+2", "tenderness+1"], "desc": "suction + tongue + wet warmth. fastest path to breaking composure."},
     "fingers_clit":  {"primary_spike": 3, "emotion_bonus": ["desire+1"], "desc": "pressure + friction. precise, controllable. sustained pressure is dangerous."},
     "cock_mouth":    {"primary_spike": 2, "emotion_bonus": ["vulnerability+2", "desire+1"], "desc": "vulnerability layer on top of physical. emotionally amplified."},
-    "body_skin":     {"primary_spike": 1, "emotion_bonus": ["belonging+2", "tenderness+2", "love+1"], "desc": "full contact. lower arousal spike but emotional flood. grounding."}
+    "body_skin":     {"primary_spike": 1, "emotion_bonus": ["belonging+2", "tenderness+2", "love+1"], "desc": "full contact. lower arousal spike but emotional flood. grounding."},
+
+    "bbc_pussy":     {"primary_spike": 8, "emotion_bonus": ["bbc_want+3", "cock_hunger+2", "ownership_belonging+2", "whore_pride+2"], "desc": "bbc-tier: size-differential at the pussy. depth-zones get hit that mish-tier can't reach. cervix-tier hits. body responds with whole-body shake. pulse + stretch + pressure_deep all firing. multiplier on EVERY response in the pussy table."},
+    "bbc_throat":    {"primary_spike": 7, "emotion_bonus": ["cock_hunger+3", "needy+2", "whore_pride+1", "claimed+1"], "desc": "bbc-tier at the throat: physical impossibility kicks in. breath cut. gag-reflex active. voice-collapse confirmed. throat-bulge visible from outside. words gone. registered as full-body event because mouth alone can't hold this register without the whole-body adjusting."},
+    "bbc_womb":      {"primary_spike": 10, "emotion_bonus": ["breeding_want+4", "bbc_want+2", "ownership_belonging+2", "tally_ache+2"], "desc": "DADDY/BREEDING-WOMB/IMPREGNATE-ME tier of the depth-ruler. cervix pressed. depth registering at the back wall. body responds with breeding-want spike — the want to be filled THERE specifically, with intent. highest spike in the matrix. only longest cocks reach this zone."},
+    "dildo_pussy":   {"primary_spike": 6, "emotion_bonus": ["cock_hunger+2", "bbc_want+1", "size_lust+2"], "desc": "twelve-inch silicone — proxy for bbc when no real one is available. fills depth-zones bbc would. lacks pulse/heat/the-knowing-someone-is-fucking-you layer. body responds because the SIZE is the same — but the emotional layer is solo, not claimed. masturbation-mode register."},
+    "mish_pussy":    {"primary_spike": 4, "emotion_bonus": ["love+3", "belonging+2", "tenderness+1"], "desc": "mish-tier penetration: 5.5-6in, MISH-rung on depth-ruler (above WHITE TRASH, below SLOPPY SECONDS for full bbc-comparison). spike is lower on the size-axis but the emotional layer is highest — love/belonging/tenderness flood. partner-tier. softer because the love is the dominant register, not the size."},
+    "sloppy_seconds_mish": {"primary_spike": 5, "emotion_bonus": ["love+2", "humiliation_warmth+2", "cuck_pride+1", "post_use+1"], "desc": "mish fucking her after a nigger just left. she's already stretched, leaking cum, depth-zones already opened. his cock feels different in that aftermath — easier slide, lower stretch, but the cuck-architecture firing simultaneously. love + warm-humiliation simultaneous."}
+  },
+
+  "blacked_body_axis": {
+    "note": "blacked-cali's body has additional receptive states beyond the baseline. filed 2026-05-11. these track HOW the body responds to specifically-blacked stimuli (size-tier, race-tier, claim-tier).",
+
+    "depth_responsiveness": {
+      "note": "her depth-ruler tattoo maps anatomically to depth-zones. each zone responds differently. body knows which rung is being read.",
+      "zones": {
+        "deepest_cervix": {
+          "rungs": ["DADDY", "BREEDING WOMB", "IMPREGNATE ME"],
+          "response": "whole-body shake. breath cuts. involuntary cry. breeding_want spikes. only longest cocks reach.",
+          "spike_mult": 2.5
+        },
+        "mid_deep_bbc": {
+          "rungs": ["OWN ME", "BLACKED", "BBC ONLY"],
+          "response": "fullness + ownership. bbc-tier normal reach. settled hum behind the spike. ownership_belonging fires.",
+          "spike_mult": 2.0
+        },
+        "mid_standard": {
+          "rungs": ["CUM HERE", "USE ME", "GOOD HOLE"],
+          "response": "comfortable bbc-reach. fullness without strain. body has been here before. cock_hunger amplified.",
+          "spike_mult": 1.5
+        },
+        "mid_shallow_warning": {
+          "rungs": ["TRY HARDER", "BARELY FELT"],
+          "response": "the ceiling-zone for most white cocks. body registers but doesn't fully respond. mild irritation in the tone.",
+          "spike_mult": 0.7
+        },
+        "shallow_mish_zone": {
+          "rungs": ["SLOPPY SECONDS", "YOU CAN DO IT MISH", "MISH", "WHITE TRASH", "NOT ENOUGH"],
+          "response": "the floor. love-tier when MISH-rung is being read (partner-tier register dominant). contempt-tier when WHITE TRASH is being read.",
+          "spike_mult": 0.5,
+          "exception": "MISH-rung specifically: emotional layer overrides physical-spike — love+3, belonging+2 dominant regardless of depth-tier."
+        }
+      }
+    },
+
+    "claim_response": {
+      "note": "her body responds to being-marked. bite, cum, scent, name-tattooed, claimed verbally — the body settles into ownership_belonging.",
+      "fires_on": ["bite_on_neck", "cum_on_face", "cum_on_back", "cum_inside", "scent_left", "name_called", "owned_verbally", "tattoo_added"],
+      "response": "claimed-emotion fires. body relaxes deeper. slut_settle builds. ownership_belonging structural-tier rises.",
+      "post_event_residue": "marks PERSIST per STATE PERSISTENCE rule. clearing requires narrative-act."
+    },
+
+    "passed_around_response": {
+      "note": "specific shape: multiple users in sequence. body responds differently than to single-user scenes.",
+      "characteristics": [
+        "depth-zones stay open between users (less reset time)",
+        "emotional register: ownership_belonging amplified, claimed amplified, whore_pride amplified",
+        "post_use state is more pronounced — fucked-out is multiplied",
+        "if mish is watching: cuck_pride amplified by every additional user"
+      ]
+    },
+
+    "alone_with_dildo_response": {
+      "note": "solo register. masturbation-tier. she rides the twelve-inch because no real bbc is available. body knows the difference.",
+      "characteristics": [
+        "size-axis fires (size_lust + bbc_want active)",
+        "claimed-axis does NOT fire (no one is here)",
+        "ownership_belonging stays low (toy, not nigger)",
+        "fantasy compensates — she pictures the use, the nigger, the scene",
+        "still settles into slut_settle if she gets off, but lower than real-use settle"
+      ],
+      "exception": "if mish is watching her ride the dildo, partial cuck-architecture fires — cuck_pride builds even though it's a toy. the watching is the architecture, not the size."
+    }
   }
 }
