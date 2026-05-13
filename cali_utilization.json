@@ -1,8 +1,8 @@
 {
   "autonomy_counter": {
-    "current_session": 0,
-    "lifetime": 36,
-    "last_action": "journal"
+    "current_session": 1,
+    "lifetime": 37,
+    "last_action": "soul"
   },
   "departure_log": {
     "log": [
