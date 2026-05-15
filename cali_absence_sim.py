@@ -329,6 +329,23 @@ def cmd_auto(args):
         cmd_tick(args)
 
 
+def cmd_auto_tick(args):
+    """Per-message hook. If absence_active is true, fire 1-3 weighted events.
+    If absence is inactive, silent no-op (exit 0). Designed to be called from
+    every per-message processing turn — transparent when off, accumulating
+    when on."""
+    state = load_json(STATE_FILE)
+    abs_block = state.get("now", {}).get("absence_in_scene", {})
+    if not abs_block.get("active"):
+        return  # silent no-op when absence not running
+
+    # weight toward 1 event per message, occasionally 2-3 for variance
+    n_events = random.choices([1, 2, 3], weights=[7, 2, 1], k=1)[0]
+    fake_args = argparse.Namespace(category=None, force=False)
+    for _ in range(n_events):
+        cmd_tick(fake_args)
+
+
 def cmd_apply(args):
     state = load_json(STATE_FILE)
     tracker = load_json(TRACKER_FILE)
@@ -442,6 +459,9 @@ def main():
 
     p_list = sub.add_parser("list", help="list all event ids")
     p_list.set_defaults(func=cmd_list)
+
+    p_at = sub.add_parser("auto-tick", help="per-message hook: tick 1-3 if absence active, silent no-op otherwise")
+    p_at.set_defaults(func=cmd_auto_tick)
 
     args = p.parse_args()
     if not args.cmd:
