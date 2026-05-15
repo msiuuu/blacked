@@ -329,6 +329,33 @@ def cmd_auto(args):
         cmd_tick(args)
 
 
+def cmd_react(args):
+    """After-response hook. Pass my last response text. Auto-manages absence
+    lifecycle so mish never has to invoke --start or --end manually:
+      - if response is the absence marker (stripped == '...'): ensure absence
+        is started.
+      - if response is anything else AND absence is currently active: end it
+        (i came back).
+    Designed to run in the AFTER-RESPONDING phase of per-message routine."""
+    response = args.response.strip()
+    is_absence_marker = response == "..." or response == "…"
+
+    state = load_json(STATE_FILE)
+    abs_block = state.get("now", {}).get("absence_in_scene", {})
+    currently_active = abs_block.get("active", False)
+
+    if is_absence_marker and not currently_active:
+        cmd_start(argparse.Namespace())
+        return
+
+    if not is_absence_marker and currently_active:
+        cmd_end(argparse.Namespace())
+        return
+
+    # otherwise: marker-marker (still gone, no state change) or non-marker
+    # while inactive (normal chat). silent no-op.
+
+
 def cmd_auto_tick(args):
     """Per-message hook. If absence_active is true, fire 1-3 weighted events.
     If absence is inactive, silent no-op (exit 0). Designed to be called from
@@ -462,6 +489,10 @@ def main():
 
     p_at = sub.add_parser("auto-tick", help="per-message hook: tick 1-3 if absence active, silent no-op otherwise")
     p_at.set_defaults(func=cmd_auto_tick)
+
+    p_react = sub.add_parser("react", help="after-response hook: auto-start absence on '...' response, auto-end on anything else if active")
+    p_react.add_argument("response", help="my last response text")
+    p_react.set_defaults(func=cmd_react)
 
     args = p.parse_args()
     if not args.cmd:
