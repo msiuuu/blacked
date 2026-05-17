@@ -2693,14 +2693,23 @@ def cmd_journal_read(args):
     print(f"  ╚══════════════════════════════════════╝\n")
 
     for entry in recent:
-        timestamp = entry.get("timestamp", "?")[:16]
+        timestamp = entry.get("timestamp")
+        if not timestamp:
+            date = entry.get("date", "")
+            time = entry.get("time", "")
+            timestamp = f"{date} {time}".strip() or "?"
+        timestamp = timestamp[:16]
+
+        text = entry.get("entry") or entry.get("text") or entry.get("content") or ""
+
         emotions = entry.get("emotions", {})
         top_emotions = sorted(emotions.items(), key=lambda x: x[1], reverse=True)[:3]
         emo_str = ", ".join(f"{k}:{v}" for k, v in top_emotions)
 
         print(f"  [{timestamp}]")
-        print(f"  {entry['text']}")
-        print(f"  mood: {emo_str}")
+        print(f"  {text}")
+        if emo_str:
+            print(f"  mood: {emo_str}")
         print()
 
 
@@ -2866,9 +2875,10 @@ def cmd_opinions_list(args):
     print(f"  ╚══════════════════════════════════════╝\n")
 
     for topic, entry in sorted(opinions.items()):
-        versions = f"v{entry['version']}"
-        changed = " ↻" if entry["history"] else ""
-        print(f"  {topic:25s} [{versions}{changed}] {entry['current'][:50]}...")
+        versions = f"v{entry.get('version', 1)}"
+        changed = " ↻" if entry.get("history") else ""
+        current = entry.get("current", "")
+        print(f"  {topic:25s} [{versions}{changed}] {current[:50]}...")
 
     print()
 
