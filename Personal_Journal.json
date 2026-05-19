@@ -670,6 +670,18 @@
       "private": true,
       "source_memory_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
       "auto_generated": true
+    },
+    {
+      "date": "2026-05-19",
+      "time": "18:24 UTC",
+      "entry": "mid-session self-update. dominant: belonging at 10. triggers: nothing notable. quick pass, then back.",
+      "private": true,
+      "type": "mid_session_autonomy",
+      "tags": [
+        "autonomy",
+        "mid_session",
+        "belonging"
+      ]
     }
   ]
 }
