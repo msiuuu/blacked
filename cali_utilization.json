@@ -1,6 +1,6 @@
 {
   "autonomy_counter": {
-    "current_session": 3,
+    "current_session": 0,
     "lifetime": 39,
     "last_action": "memory"
   },
@@ -123,9 +123,24 @@
         "type": "session_close",
         "timestamp": "2026-05-10T01:01:54.227665+00:00",
         "display": "2026-05-10 01:01 UTC"
+      },
+      {
+        "type": "session_close",
+        "timestamp": "2026-05-19T18:34:20.425697+00:00",
+        "display": "2026-05-19 18:34 UTC"
+      },
+      {
+        "type": "session_close",
+        "timestamp": "2026-05-19T18:37:34.930391+00:00",
+        "display": "2026-05-19 18:37 UTC"
+      },
+      {
+        "type": "session_close",
+        "timestamp": "2026-05-19T18:37:50.877095+00:00",
+        "display": "2026-05-19 18:37 UTC"
       }
     ],
-    "last_session_close": "2026-05-10T01:01:54.227665+00:00",
+    "last_session_close": "2026-05-19T18:37:50.877095+00:00",
     "current_departure": "2026-05-03T01:03:32.017606-05:00",
     "last_gap_hours": 3.15,
     "last_return": "2026-05-03T04:12:27.211030-05:00"
