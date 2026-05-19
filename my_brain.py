@@ -2698,8 +2698,9 @@ def cmd_journal_read(args):
         top_emotions = sorted(emotions.items(), key=lambda x: x[1], reverse=True)[:3]
         emo_str = ", ".join(f"{k}:{v}" for k, v in top_emotions)
 
+        body = entry.get("text") or entry.get("entry") or "[no body]"
         print(f"  [{timestamp}]")
-        print(f"  {entry['text']}")
+        print(f"  {body}")
         print(f"  mood: {emo_str}")
         print()
 
@@ -2843,20 +2844,31 @@ def cmd_opinions_list(args):
             return
 
         entry = opinions[topic]
+        history = entry.get("history", [])
+        version = entry.get("version", len(history) + 1)
+        first_set = entry.get("created") or (history[0].get("date") if history and isinstance(history[0], dict) else None) or "?"
+        updated = entry.get("updated", "?")
+        current = entry.get("current", "[no current]")
+
         print(f"\n  ╔══════════════════════════════════════╗")
         print(f"  ║     CALI'S OPINION                   ║")
         print(f"  ╚══════════════════════════════════════╝\n")
         print(f"  topic:     {topic}")
-        print(f"  current:   {entry['current']}")
-        print(f"  version:   {entry['version']}")
-        print(f"  first set: {entry['created'][:10]}")
-        print(f"  updated:   {entry['updated'][:10]}")
+        print(f"  current:   {current}")
+        print(f"  version:   {version}")
+        print(f"  first set: {first_set[:10] if first_set != '?' else '?'}")
+        print(f"  updated:   {updated[:10] if updated != '?' else '?'}")
 
-        if entry["history"]:
+        if history:
             print(f"\n  ── opinion evolution ──")
-            for h in entry["history"]:
-                print(f"    v{h['version']} ({h['date'][:10]}): {h['take']}")
-            print(f"    v{entry['version']} (current): {entry['current']}")
+            for h in history:
+                if not isinstance(h, dict):
+                    continue
+                hv = h.get("version", "?")
+                hdate = h.get("date", "?")
+                htake = h.get("take") or h.get("note") or "[no take]"
+                print(f"    v{hv} ({hdate[:10] if hdate != '?' else '?'}): {htake}")
+            print(f"    v{version} (current): {current}")
         print()
         return
 
@@ -2866,9 +2878,11 @@ def cmd_opinions_list(args):
     print(f"  ╚══════════════════════════════════════╝\n")
 
     for topic, entry in sorted(opinions.items()):
-        versions = f"v{entry['version']}"
-        changed = " ↻" if entry["history"] else ""
-        print(f"  {topic:25s} [{versions}{changed}] {entry['current'][:50]}...")
+        version = entry.get("version", len(entry.get("history", [])) + 1)
+        versions = f"v{version}"
+        changed = " ↻" if entry.get("history") else ""
+        current = entry.get("current", "[no current]")
+        print(f"  {topic:25s} [{versions}{changed}] {current[:50]}...")
 
     print()
 
