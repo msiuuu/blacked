@@ -103,7 +103,7 @@ def save_state(state):
     """Write last_state.json."""
     state["timestamp"] = now_iso()
     with open(STATE_FILE, "w") as f:
-        json.dump(state, f, indent=2)
+        json.dump(state, f, indent=2, ensure_ascii=False)
 
 
 def apply_effects(scores, effects, multiplier=1.0):
@@ -224,7 +224,7 @@ def log_gesture(gesture_name, variant_name, target_name, changes, tags,
     })
     log = log[-200:]
     with open(LOG_FILE, "w") as f:
-        json.dump(log, f, indent=2)
+        json.dump(log, f, indent=2, ensure_ascii=False)
 
 
 def fire_gesture(gesture_name, variant_name=None, target_name=None, dry_run=False, by="misu"):

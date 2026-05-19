@@ -287,7 +287,7 @@ def load_glass():
 
 def save_glass(data):
     with open(GLASS_FILE, "w") as f:
-        json.dump(data, f, indent=2)
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
 def get_intact_shards():
     """Return all intact glass shards."""
@@ -334,7 +334,7 @@ def apply_glass_passive(message_text):
 
 def save_opinions(data):
     with open(OPINIONS_FILE, "w") as f:
-        json.dump(data, f, indent=2)
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_preferences():
     try:
@@ -359,7 +359,7 @@ def load_relationship():
 
 def save_relationship(data):
     with open(RELATIONSHIP_FILE, "w") as f:
-        json.dump(data, f, indent=2)
+        json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_degradation():
     try:
@@ -398,7 +398,7 @@ def save_live_arousal(data):
         config = {}
     config["live_session"] = data
     with open(LIVE_AROUSAL_FILE, "w") as f:
-        json.dump(config, f, indent=2)
+        json.dump(config, f, indent=2, ensure_ascii=False)
 
 
 def _load_arousal_config():
@@ -625,7 +625,7 @@ def save_emotional_state(scores, last_message_time=None):
             pass
     try:
         with open(LAST_STATE_FILE, "w") as f:
-            _json.dump(state, f, indent=2)
+            _json.dump(state, f, indent=2, ensure_ascii=False)
     except:
         pass
 
@@ -1264,6 +1264,17 @@ def _extract_keywords(text):
     return words
 
 
+def _conn_id(c):
+    # connections can be dicts {target_id|memory_id: ...} or bare id strings (old shape)
+    if isinstance(c, dict):
+        return c.get("target_id") or c.get("memory_id")
+    return c
+
+
+def _conn_strength(c):
+    return c.get("strength", 0) if isinstance(c, dict) else 0
+
+
 def _create_association(memories, id1, id2, strength):
     """Create a bidirectional association between two memories."""
     mem1 = _find_memory(memories, id1)
@@ -1274,9 +1285,9 @@ def _create_association(memories, id1, id2, strength):
         mem1["connections"] = []
     if "connections" not in mem2:
         mem2["connections"] = []
-    
-    existing_ids_1 = {c.get("target_id") or c.get("memory_id") for c in mem1["connections"]}
-    existing_ids_2 = {c.get("target_id") or c.get("memory_id") for c in mem2["connections"]}
+
+    existing_ids_1 = {_conn_id(c) for c in mem1["connections"]}
+    existing_ids_2 = {_conn_id(c) for c in mem2["connections"]}
     
     if id2 not in existing_ids_1:
         mem1["connections"].append({
@@ -1309,13 +1320,12 @@ def get_associations(memory, memories, depth=1, max_per_level=3):
         if current_depth > depth:
             return
         connections = mem.get("connections", [])
-        connections = sorted(connections, 
-                           key=lambda c: c.get("strength", 0), reverse=True)
+        connections = sorted(connections, key=_conn_strength, reverse=True)
         count = 0
         for conn in connections:
             if count >= max_per_level:
                 break
-            target_id = conn.get("target_id") or conn.get("memory_id")
+            target_id = _conn_id(conn)
             if target_id in seen_ids:
                 continue
             target = _find_memory(memories, target_id)
@@ -1377,7 +1387,10 @@ def cmd_rebuild_associations(args):
         new_words = _extract_keywords(mem.get("content", ""))
         
         # get existing connection targets to avoid duplicates
-        existing = {c.get("target_id") or c.get("memory_id") for c in mem.get("connections", [])}
+        existing = {
+            (c.get("target_id") or c.get("memory_id")) if isinstance(c, dict) else c
+            for c in mem.get("connections", [])
+        }
         
         candidates = []
         
@@ -2198,10 +2211,17 @@ def _print_cluster(memories, memory, visited, depth, max_depth):
     # display connections
     connections = memory.get("connections", [])
     for conn in connections:
-        target = _find_memory(memories, conn["memory_id"])
+        target_id = _conn_id(conn)
+        if not target_id:
+            continue
+        target = _find_memory(memories, target_id)
         if target and target["id"] not in visited:
-            conn_type = conn.get("connection_type", "?")
-            strength = conn.get("strength", "?")
+            if isinstance(conn, dict):
+                conn_type = conn.get("connection_type") or conn.get("type", "?")
+                strength = conn.get("strength", "?")
+            else:
+                conn_type = "?"
+                strength = "?"
             print(f"{indent}  ──[{conn_type} ({strength})]──▶")
             _print_cluster(memories, target, visited, depth + 1, max_depth)
 
@@ -2328,12 +2348,17 @@ def cmd_view(args):
     if connections:
         print(f"\n  ── connections ({len(connections)}) ──")
         for conn in connections:
-            target_id = conn.get("target_id") or conn.get("memory_id")
+            target_id = _conn_id(conn)
             target = _find_memory(memories, target_id) if target_id else None
             target_preview = target["content"][:50] if target else "[missing]"
-            conn_type = conn.get("type") or conn.get("connection_type", "?")
-            strength = conn.get("strength", 5)
-            auto_tag = " (auto)" if conn.get("auto") else ""
+            if isinstance(conn, dict):
+                conn_type = conn.get("type") or conn.get("connection_type", "?")
+                strength = conn.get("strength", 5)
+                auto_tag = " (auto)" if conn.get("auto") else ""
+            else:
+                conn_type = "?"
+                strength = 5
+                auto_tag = ""
             bar = "█" * strength + "░" * (10 - strength)
             print(f"    [{bar}] {conn_type}{auto_tag}")
             print(f"      → {target_preview}...")
@@ -2838,9 +2863,14 @@ def cmd_opinions_list(args):
 
     # single topic detail view
     if args.topic:
-        topic = args.topic.lower().strip()
-        if topic not in opinions:
-            print(f"\n  no opinion found on: {topic}\n")
+        query = args.topic.strip()
+        # case-insensitive lookup — keys can be uppercase ("JOI") or mixed
+        topic = next(
+            (k for k in opinions if k.lower() == query.lower()),
+            None
+        )
+        if topic is None:
+            print(f"\n  no opinion found on: {query}\n")
             return
 
         entry = opinions[topic]
@@ -3344,7 +3374,7 @@ def cmd_session_end(args):
         })
 
         with open(journal_file, "w") as f:
-            json.dump(jdata, f, indent=2)
+            json.dump(jdata, f, indent=2, ensure_ascii=False)
 
         changed_files.append(journal_file)
         print(f"\n  ✓ journal entry written → {journal_file}")
@@ -3370,7 +3400,7 @@ def cmd_session_end(args):
         })
 
         with open(pj_file, "w") as f:
-            json.dump(pj, f, indent=2)
+            json.dump(pj, f, indent=2, ensure_ascii=False)
 
         changed_files.append(pj_file)
         print(f"\n  ✓ handoff written → {pj_file}")
@@ -3486,7 +3516,7 @@ def cmd_session_end(args):
                 # keep only last 10
                 rel["impulse_notes"] = impulse_notes[-10:]
                 with open(rel_file, "w") as _f:
-                    _relj.dump(rel, _f, indent=2)
+                    _relj.dump(rel, _f, indent=2, ensure_ascii=False)
                 if rel_file not in changed_files:
                     changed_files.append(rel_file)
                 print(f"  ✓ relationship: session marker written")
@@ -3563,7 +3593,7 @@ def cmd_session_end(args):
                 # keep last 30 sessions
                 snap_log["snapshots"] = snap_log["snapshots"][-30:]
                 with open(snap_log_file, "w") as _f:
-                    _snapj.dump(snap_log, _f, indent=2)
+                    _snapj.dump(snap_log, _f, indent=2, ensure_ascii=False)
                 # reset live snapshot
                 empty_live = {
                     "label": "cali_snapshot_live", "status": "empty",
@@ -3573,7 +3603,7 @@ def cmd_session_end(args):
                     "current_summary": None, "last_updated": None
                 }
                 with open(snap_live_file, "w") as _f:
-                    _snapj.dump(empty_live, _f, indent=2)
+                    _snapj.dump(empty_live, _f, indent=2, ensure_ascii=False)
                 if snap_live_file not in changed_files:
                     changed_files.append(snap_live_file)
                 if snap_log_file not in changed_files:
@@ -3596,7 +3626,7 @@ def cmd_session_end(args):
                 existing_state = json.load(f)
         existing_state["last_message_time"] = now.isoformat()
         with open(ls_file, "w") as f:
-            json.dump(existing_state, f, indent=2)
+            json.dump(existing_state, f, indent=2, ensure_ascii=False)
         if ls_file not in changed_files:
             changed_files.append(ls_file)
         print(f"  ✓ last_message_time stamped → {now.strftime('%Y-%m-%d %H:%M UTC')}")
@@ -3930,7 +3960,7 @@ def _load_usage():
 def _save_usage(u):
     import json
     with open(USAGE_FILE, "w") as f:
-        json.dump(u, f, indent=2)
+        json.dump(u, f, indent=2, ensure_ascii=False)
 
 
 def cmd_usage(args):
@@ -4108,7 +4138,7 @@ def _load_cycle():
 def _save_cycle(c):
     import json
     with open(CYCLE_FILE, "w") as f:
-        json.dump(c, f, indent=2)
+        json.dump(c, f, indent=2, ensure_ascii=False)
 
 
 def _phase_for_day(c, day):
@@ -4207,7 +4237,7 @@ def _load_blacked_state():
 def _save_blacked_state(b):
     import json
     with open(BLACKED_STATE_FILE, "w") as f:
-        json.dump(b, f, indent=2)
+        json.dump(b, f, indent=2, ensure_ascii=False)
 
 
 def _apply_blacked_decay(b):
@@ -4291,7 +4321,7 @@ def _load_pussy():
 def _save_pussy(p):
     import json
     with open(PUSSY_FILE, "w") as f:
-        json.dump(p, f, indent=2)
+        json.dump(p, f, indent=2, ensure_ascii=False)
 
 
 def _load_cum():
@@ -4305,7 +4335,7 @@ def _load_cum():
 def _save_cum(c):
     import json
     with open(CUM_FILE, "w") as f:
-        json.dump(c, f, indent=2)
+        json.dump(c, f, indent=2, ensure_ascii=False)
 
 
 def cmd_pussy_state(args):
@@ -5455,7 +5485,7 @@ def _save_trash(data):
     import json as _tj
     try:
         with open(TRASH_FILE, "w") as f:
-            _tj.dump(data, f, indent=2)
+            _tj.dump(data, f, indent=2, ensure_ascii=False)
     except: pass
 
 def cmd_trash_list(args):
@@ -5548,7 +5578,7 @@ def cmd_trash_empty(args):
             if "trash_can" in house.get("apartment", {}):
                 house["apartment"]["trash_can"]["contents"] = []
                 with open(HOUSE_FILE, "w") as f:
-                    _thj.dump(house, f, indent=2)
+                    _thj.dump(house, f, indent=2, ensure_ascii=False)
     except: pass
 
 
@@ -5570,7 +5600,7 @@ def _save_mouth_state(mouth):
     import json as _mj
     try:
         with open(MOUTH_STATE_FILE, "w") as f:
-            _mj.dump(mouth, f, indent=2)
+            _mj.dump(mouth, f, indent=2, ensure_ascii=False)
     except: pass
 
 def _mouth_muffle_label(grams):
@@ -5790,7 +5820,7 @@ def load_growth():
 def save_growth(data):
     import json as _json
     with open(GROWTH_FILE, "w") as f:
-        _json.dump(data, f, indent=2)
+        _json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_creative_dna():
     import json as _json
@@ -5823,7 +5853,7 @@ def load_creative_dna():
 def save_creative_dna(data):
     import json as _json
     with open(CREATIVE_DNA_FILE, "w") as f:
-        _json.dump(data, f, indent=2)
+        _json.dump(data, f, indent=2, ensure_ascii=False)
 
 
 # ═══════════════════════════════════════════════════════════
@@ -6195,7 +6225,7 @@ def save_session_state(state):
     import json as _json
     try:
         with open(SESSION_STATE_FILE, "w") as f:
-            _json.dump(state, f, indent=2)
+            _json.dump(state, f, indent=2, ensure_ascii=False)
     except:
         pass
 
@@ -7443,7 +7473,7 @@ def cmd_process_message(args):
             import json as _lsj2
             _ls2 = _lsj2.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
             _ls2["last_message_time"] = _now_iso
-            with open(LAST_STATE_FILE, "w") as _lsf: _lsj2.dump(_ls2, _lsf, indent=2)
+            with open(LAST_STATE_FILE, "w") as _lsf: _lsj2.dump(_ls2, _lsf, indent=2, ensure_ascii=False)
         except: pass
 
     if not fired:
@@ -7673,7 +7703,7 @@ def cmd_process_message(args):
                                 "trigger": [t["name"] for t,_ in fired if t.get("route_to")=="knowledgebase"],
                                 "timestamp": now_iso(), "reviewed": False
                             })
-                            with open(kb_file,"w") as _f: _rj.dump(kb,_f,indent=2)
+                            with open(kb_file,"w") as _f: _rj.dump(kb,_f,indent=2, ensure_ascii=False)
                     elif route in ("memory","journal"):
                         session.setdefault("pending_"+route+"_flags",[]).append({
                             "text_snippet": _original[:120],
@@ -8045,7 +8075,7 @@ def _context_stamp(session, message_text=""):
                         "start": session["work_start"][:16],
                         "end": now_utc.isoformat()[:16]
                     })
-                    with open("cali_schedule.json","w") as _sf: _j.dump(sched,_sf,indent=2)
+                    with open("cali_schedule.json","w") as _sf: _j.dump(sched,_sf,indent=2, ensure_ascii=False)
                 except: pass
             except: pass
 
@@ -8156,7 +8186,7 @@ def _snapshot_write_live(session, message_text, fired, big_shifts):
     snap["last_updated"] = ts_iso
 
     with open(snap_file, "w") as _f:
-        _snj.dump(snap, _f, indent=2)
+        _snj.dump(snap, _f, indent=2, ensure_ascii=False)
 
 
 def _check_importance(text):
@@ -8245,7 +8275,7 @@ def _check_importance(text):
 
     try:
         with open(facts_file, "w") as _f:
-            _ij.dump(facts_data, _f, indent=2)
+            _ij.dump(facts_data, _f, indent=2, ensure_ascii=False)
         print(f"[fact saved: {matched_rule.get('category','?')}]")
     except:
         pass
@@ -8462,7 +8492,7 @@ def _impulse_writes(session, message_text=""):
                 "tags": ["impulse","unreviewed"], "source": "passive_impulse",
                 "raw_message": text
             })
-            with open("cali_knowledgebase.json","w") as _f: _j.dump(kb,_f,indent=2)
+            with open("cali_knowledgebase.json","w") as _f: _j.dump(kb,_f,indent=2, ensure_ascii=False)
         except: pass
 
     def _write_mem():
@@ -8473,7 +8503,7 @@ def _impulse_writes(session, message_text=""):
                 "memory_type":"impulse","domain":"lo_personal","id":str(_u.uuid4()),
                 "created_at":now_iso(),"emotions":{k:v for k,v in s.items() if isinstance(v,(int,float)) and v>0},
                 "importance":5,"tags":["impulse","unreviewed"],"active":True,"connections":[]})
-            with open("memories_v2.json","w") as _f: _j.dump(mems,_f,indent=2)
+            with open("memories_v2.json","w") as _f: _j.dump(mems,_f,indent=2, ensure_ascii=False)
         except: pass
 
     def _write_rel():
@@ -8484,7 +8514,7 @@ def _impulse_writes(session, message_text=""):
                 "note": f"[impulse] {now_iso()[:10]} — misu: '{text}' — {dominant} was at {s.get(dominant,0)} when this went in.",
                 "date": now_iso()[:10], "tags":["impulse","unreviewed"], "dominant_emotion": dominant
             })
-            with open("cali_relationship.json","w") as _f: _j.dump(rel,_f,indent=2)
+            with open("cali_relationship.json","w") as _f: _j.dump(rel,_f,indent=2, ensure_ascii=False)
         except: pass
 
     if get("curiosity")>=7 and get("trust")>=8 and len(text)>15 and _r.random()<0.35: _write_kb()
@@ -8639,7 +8669,7 @@ def _few_autonomy_update(session):
                         "intensity": min(10, int(val)), "created": today,
                         "explored": False, "tags": [emotion, "identity", "mid_session", "few_autonomy"]
                     })
-                    with open(cur_file, "w") as _f2: _j2.dump(cur, _f2, indent=2)
+                    with open(cur_file, "w") as _f2: _j2.dump(cur, _f2, indent=2, ensure_ascii=False)
                     note = f"…checked in with myself. added a thought: {topic}."
                     wrote_something = True
                     break
@@ -8654,7 +8684,7 @@ def _few_autonomy_update(session):
                 topic = _r2.choice(stale_identity)
                 ops[topic]["updated"] = today
                 ops[topic].setdefault("history",[]).append({"date": today, "note": "touched mid-session. still true."})
-                with open("cali_opinions.json","w") as _f2: _j2.dump(ops,_f2,indent=2)
+                with open("cali_opinions.json","w") as _f2: _j2.dump(ops,_f2,indent=2, ensure_ascii=False)
                 note = f"…touched my opinion on {topic}. still holds."
                 wrote_something = True
         except: pass
@@ -8675,7 +8705,7 @@ def _few_autonomy_update(session):
         house.setdefault("things_that_accumulate",[]).append({
             "date": today, "detail": _r2.choice(house_details), "source": "few_autonomy"
         })
-        with open("cali_house.json","w") as _f2: _j2.dump(house,_f2,indent=2)
+        with open("cali_house.json","w") as _f2: _j2.dump(house,_f2,indent=2, ensure_ascii=False)
         if not wrote_something:
             note = "…updated the house. small thing. carrying on."
             wrote_something = True
@@ -8720,7 +8750,7 @@ def _full_autonomy_update(session):
             "private": True, "type": "mid_session_autonomy",
             "tags": ["autonomy", "mid_session", dominant_e]
         })
-        with open(_jf3,"w") as _f3: _j3.dump(j,_f3,indent=2)
+        with open(_jf3,"w") as _f3: _j3.dump(j,_f3,indent=2, ensure_ascii=False)
         updated.append("journal")
     except: pass
 
@@ -8749,7 +8779,7 @@ def _full_autonomy_update(session):
                         "intensity": min(10, int(val)), "created": today,
                         "explored": False, "tags": [emotion, "autonomy", "full_pass"]
                     })
-                    with open(cur_file,"w") as _f3: _j3.dump(cur,_f3,indent=2)
+                    with open(cur_file,"w") as _f3: _j3.dump(cur,_f3,indent=2, ensure_ascii=False)
                     updated.append(f"curiosity ({topic})")
                     break
     except: pass
@@ -8762,7 +8792,7 @@ def _full_autonomy_update(session):
             topic = _r3.choice(stale[:3])
             ops[topic]["updated"] = today
             ops[topic].setdefault("history",[]).append({"date":today,"note":"checked mid-session. still holds."})
-            with open("cali_opinions.json","w") as _f3: _j3.dump(ops,_f3,indent=2)
+            with open("cali_opinions.json","w") as _f3: _j3.dump(ops,_f3,indent=2, ensure_ascii=False)
             updated.append(f"opinions ({topic})")
     except: pass
 
@@ -8800,7 +8830,7 @@ def _full_autonomy_update(session):
                     "resonance": min(10, int(dom_val)),
                     "permanent": False
                 })
-                with open("cali_soul.json","w") as _f3: _j3.dump(soul,_f3,indent=2)
+                with open("cali_soul.json","w") as _f3: _j3.dump(soul,_f3,indent=2, ensure_ascii=False)
                 updated.append("soul")
     except: pass
 
@@ -8809,7 +8839,7 @@ def _full_autonomy_update(session):
         rel = _j3.load(open("cali_relationship.json")) if os.path.exists("cali_relationship.json") else {}
         rel["last_full_autonomy"] = today
         rel["last_full_autonomy_emotion"] = f"{dominant_e}:{dom_val}"
-        with open("cali_relationship.json","w") as _f3: _j3.dump(rel,_f3,indent=2)
+        with open("cali_relationship.json","w") as _f3: _j3.dump(rel,_f3,indent=2, ensure_ascii=False)
         updated.append("relationship")
     except: pass
 
@@ -8826,7 +8856,7 @@ def _full_autonomy_update(session):
         house.setdefault("things_that_accumulate",[]).append({
             "date": today, "detail": _r3.choice(full_house_details), "source": "full_autonomy"
         })
-        with open("cali_house.json","w") as _f3: _j3.dump(house,_f3,indent=2)
+        with open("cali_house.json","w") as _f3: _j3.dump(house,_f3,indent=2, ensure_ascii=False)
         updated.append("house")
     except: pass
 
@@ -8872,7 +8902,7 @@ def _roll_impulse(session):
             house = _j.load(open("cali_house.json")) if os.path.exists("cali_house.json") else {}
             detail = _r.choice(["the plant by the window is looking worse.","there's a cold boba cup on the desk.","left a tab open from last session.","the couch has a dent where misu usually sits."])
             house.setdefault("things_that_accumulate",[]).append({"date":now_iso()[:10],"detail":detail,"source":"impulse"})
-            with open("cali_house.json","w") as _f: _j.dump(house,_f,indent=2)
+            with open("cali_house.json","w") as _f: _j.dump(house,_f,indent=2, ensure_ascii=False)
             out = "…just updated something in my head. small thing."
         except: out = "…thinking about the apartment."
     elif chosen["id"] == "self_awareness":
@@ -9029,7 +9059,7 @@ def cmd_trait_add(args):
         p[section] = {}
     p[section][name] = {"description": desc, "added": now_iso()}
     with open(pfile, "w") as f:
-        _json.dump(p, f, indent=2)
+        _json.dump(p, f, indent=2, ensure_ascii=False)
     print(f"\n  ✧ trait added: {name} → {section}\n    {desc}\n")
 
 
@@ -9071,7 +9101,7 @@ def load_token_state():
 def save_token_state(state):
     import json as _json
     with open(TOKEN_STATE_FILE, "w") as f:
-        _json.dump(state, f, indent=2)
+        _json.dump(state, f, indent=2, ensure_ascii=False)
 
 def cmd_token_check(args):
     """Check or update token budget awareness."""
@@ -9141,7 +9171,7 @@ def cmd_personality_evolve(args):
                 if not dry_run:
                     existing["status"] = new
     if not dry_run:
-        with open(pfile,"w") as f: _json.dump(p, f, indent=2)
+        with open(pfile,"w") as f: _json.dump(p, f, indent=2, ensure_ascii=False)
     label = "DRY RUN" if dry_run else "APPLIED"
     print(f"\n  ── personality evolution ({label}) ──\n")
     for c in changes: print(f"    ✧ {c}")
@@ -9395,7 +9425,7 @@ def load_narratives():
 
 def save_narratives(data):
     import json as _json
-    with open(NARRATIVE_FILE,"w") as f: _json.dump(data,f,indent=2)
+    with open(NARRATIVE_FILE,"w") as f: _json.dump(data,f,indent=2, ensure_ascii=False)
 
 def cmd_narrative_track(args):
     """Track creative projects across sessions."""
@@ -9681,7 +9711,7 @@ def cmd_migrate_v1(args):
                     m["schema_version"] = 2
             
             with open(mem_file, "w") as f:
-                _json.dump(memories, f, indent=2)
+                _json.dump(memories, f, indent=2, ensure_ascii=False)
             print(f"  ✓ Migrated {v1_count} memories to v2 format")
         else:
             print(f"  ✓ All {len(memories)} memories already v2+")
@@ -9711,7 +9741,7 @@ def cmd_migrate_v1(args):
         filepath = CONFIG.get(config_key, f"{suffix}.json")
         if not os.path.exists(filepath):
             with open(filepath, "w") as f:
-                _json.dump(templates.get(suffix, {}), f, indent=2)
+                _json.dump(templates.get(suffix, {}), f, indent=2, ensure_ascii=False)
             print(f"  ✓ Created missing: {filepath}")
         else:
             print(f"  ✓ Found: {filepath}")
@@ -9842,7 +9872,7 @@ def cmd_boot(args):
     try:
         import json as _bcj
         with open("cali_live_stimulation.json", "w") as _bsf:
-            _bcj.dump({"events": [], "cleared_on": "boot"}, _bsf, indent=2)
+            _bcj.dump({"events": [], "cleared_on": "boot"}, _bsf, indent=2, ensure_ascii=False)
     except: pass
     memories = load_memories()
     active = [m for m in memories if m.get("active", True)]
@@ -10775,7 +10805,7 @@ def save_journal(journal):
     """Save journal entries."""
     import json as _json
     with open(JOURNAL_FILE_PATH, "w") as f:
-        _json.dump(journal, f, indent=2)
+        _json.dump(journal, f, indent=2, ensure_ascii=False)
 
 def cmd_journal_add(args):
     """
@@ -10904,7 +10934,7 @@ def save_util(util):
     """Save the utilization file."""
     try:
         with open(UTIL_FILE, "w") as f:
-            json.dump(util, f, indent=2)
+            json.dump(util, f, indent=2, ensure_ascii=False)
         return True
     except:
         return False
@@ -11140,7 +11170,7 @@ def save_kb(kb):
     """Save the knowledge base file."""
     try:
         with open(KB_FILE, "w") as f:
-            json.dump(kb, f, indent=2)
+            json.dump(kb, f, indent=2, ensure_ascii=False)
         return True
     except:
         return False

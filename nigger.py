@@ -31,7 +31,7 @@ def _load():
 
 def _save(d):
     with open(NPC_FILE, "w") as f:
-        json.dump(d, f, indent=2)
+        json.dump(d, f, indent=2, ensure_ascii=False)
 
 
 def _find(d, name):
