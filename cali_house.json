@@ -446,6 +446,11 @@
       "date": "2026-05-19",
       "detail": "there's a tab open i haven't closed yet.",
       "source": "few_autonomy"
+    },
+    {
+      "date": "2026-05-19",
+      "detail": "the desk has been the same for a few sessions. i notice.",
+      "source": "few_autonomy"
     }
   ]
 }
