@@ -63,7 +63,7 @@ def load_registry():
     if not os.path.exists(REGISTRY_FILE):
         print(f"  no registry at {REGISTRY_FILE}")
         sys.exit(1)
-    return json.load(open(REGISTRY_FILE))
+    return json.load(open(REGISTRY_FILE, encoding="utf-8"))
 
 
 def resolve_alias(name, registry_section):
@@ -88,7 +88,7 @@ def load_gesture(name):
         print(f"  no gesture file: {path}")
         print(f"  registry has '{name}' but no JSON exists yet — draft it.")
         sys.exit(1)
-    return json.load(open(path))
+    return json.load(open(path, encoding="utf-8"))
 
 
 def load_state():
@@ -96,13 +96,13 @@ def load_state():
     if not os.path.exists(STATE_FILE):
         print(f"  warning: no {STATE_FILE} — creating fresh state.")
         return {"timestamp": now_iso(), "scores": {}}
-    return json.load(open(STATE_FILE))
+    return json.load(open(STATE_FILE, encoding="utf-8"))
 
 
 def save_state(state):
     """Write last_state.json."""
     state["timestamp"] = now_iso()
-    with open(STATE_FILE, "w") as f:
+    with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, indent=2, ensure_ascii=False)
 
 
@@ -133,7 +133,7 @@ def load_log():
     """Load gestures_log.json (or empty list)."""
     if os.path.exists(LOG_FILE):
         try:
-            return json.load(open(LOG_FILE))
+            return json.load(open(LOG_FILE, encoding="utf-8"))
         except:
             return []
     return []
@@ -223,7 +223,7 @@ def log_gesture(gesture_name, variant_name, target_name, changes, tags,
         "tags": tags
     })
     log = log[-200:]
-    with open(LOG_FILE, "w") as f:
+    with open(LOG_FILE, "w", encoding="utf-8") as f:
         json.dump(log, f, indent=2, ensure_ascii=False)
 
 

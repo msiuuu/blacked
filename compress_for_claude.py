@@ -20,7 +20,7 @@ import argparse
 
 def compress(input_path, output_path):
     print(f"\n  Loading {input_path}...")
-    with open(input_path) as f:
+    with open(input_path, encoding="utf-8") as f:
         memories = json.load(f)
 
     full_size = len(json.dumps(memories))

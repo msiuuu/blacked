@@ -59,7 +59,7 @@ def load_config():
     if os.path.exists(CONFIG_FILE):
         try:
             import json as _json
-            user_config = _json.load(open(CONFIG_FILE))
+            user_config = _json.load(open(CONFIG_FILE, encoding="utf-8"))
             defaults.update(user_config)
         except:
             pass
@@ -280,13 +280,13 @@ GLASS_FILE           = CONFIG.get("glass_file",           "cali_glass.json")
 
 def load_glass():
     try:
-        with open(GLASS_FILE) as f:
+        with open(GLASS_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {"shards": [], "shattered_history": []}
 
 def save_glass(data):
-    with open(GLASS_FILE, "w") as f:
+    with open(GLASS_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 def get_intact_shards():
@@ -327,64 +327,64 @@ def apply_glass_passive(message_text):
 
 
     try:
-        with open(OPINIONS_FILE) as f:
+        with open(OPINIONS_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {"opinions": []}
 
 def save_opinions(data):
-    with open(OPINIONS_FILE, "w") as f:
+    with open(OPINIONS_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_preferences():
     try:
-        with open(PREFERENCES_FILE) as f:
+        with open(PREFERENCES_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {}
 
 def load_house():
     try:
-        with open(HOUSE_FILE) as f:
+        with open(HOUSE_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {}
 
 def load_relationship():
     try:
-        with open(RELATIONSHIP_FILE) as f:
+        with open(RELATIONSHIP_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {}
 
 def save_relationship(data):
-    with open(RELATIONSHIP_FILE, "w") as f:
+    with open(RELATIONSHIP_FILE, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_degradation():
     try:
-        with open(DEGRADATION_FILE) as f:
+        with open(DEGRADATION_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {"current": 0, "baseline": 0}
 
 def load_session_config():
     try:
-        with open(SESSION_CONFIG_FILE) as f:
+        with open(SESSION_CONFIG_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {}
 
 def load_token_config():
     try:
-        with open(TOKEN_CONFIG_FILE) as f:
+        with open(TOKEN_CONFIG_FILE, encoding="utf-8") as f:
             return json.load(f)
     except:
         return {"current_mode": "normal"}
 
 def load_live_arousal():
     try:
-        with open(LIVE_AROUSAL_FILE) as f:
+        with open(LIVE_AROUSAL_FILE, encoding="utf-8") as f:
             config = json.load(f)
         return config.get("live_session", {"active_session": False, "current_arousal": 5})
     except:
@@ -392,18 +392,18 @@ def load_live_arousal():
 
 def save_live_arousal(data):
     try:
-        with open(LIVE_AROUSAL_FILE) as f:
+        with open(LIVE_AROUSAL_FILE, encoding="utf-8") as f:
             config = json.load(f)
     except:
         config = {}
     config["live_session"] = data
-    with open(LIVE_AROUSAL_FILE, "w") as f:
+    with open(LIVE_AROUSAL_FILE, "w", encoding="utf-8") as f:
         json.dump(config, f, indent=2, ensure_ascii=False)
 
 
 def _load_arousal_config():
     try:
-        with open("cali_arousal_config.json") as f:
+        with open("cali_arousal_config.json", encoding="utf-8") as f:
             c = json.load(f)
         tiers = {int(k): v for k, v in c.get("tiers", {}).items()}
         time_baseline = [(e["hours"], e["level"]) for e in c.get("time_baseline", {}).get("curve", [])]
@@ -433,7 +433,7 @@ def _load_filter_config():
     defaults_amps = {"desire":0.5,"anger":1.0}
     defaults_supps = {"shame":2.0}
     try:
-        with open("cali_filter_config.json") as f:
+        with open("cali_filter_config.json", encoding="utf-8") as f:
             c = json.load(f)
         tiers = {int(k): v for k, v in c.get("tiers", {}).items()}
         if not tiers:
@@ -618,13 +618,13 @@ def save_emotional_state(scores, last_message_time=None):
     else:
         # try to carry forward from existing last_state
         try:
-            existing = _json.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
+            existing = _json.load(open(LAST_STATE_FILE, encoding="utf-8")) if os.path.exists(LAST_STATE_FILE) else {}
             if "last_message_time" in existing:
                 state["last_message_time"] = existing["last_message_time"]
         except:
             pass
     try:
-        with open(LAST_STATE_FILE, "w") as f:
+        with open(LAST_STATE_FILE, "w", encoding="utf-8") as f:
             _json.dump(state, f, indent=2, ensure_ascii=False)
     except:
         pass
@@ -634,7 +634,7 @@ def load_last_state():
     import json as _json
     try:
         if os.path.exists(LAST_STATE_FILE):
-            return _json.load(open(LAST_STATE_FILE))
+            return _json.load(open(LAST_STATE_FILE, encoding="utf-8"))
     except:
         pass
     return None
@@ -1633,7 +1633,7 @@ def cmd_emotional_state(args):
     _last_time_raw = None
     try:
         import json as _gapj
-        _ls_gap = _gapj.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
+        _ls_gap = _gapj.load(open(LAST_STATE_FILE, encoding="utf-8")) if os.path.exists(LAST_STATE_FILE) else {}
         _last_time_raw = _ls_gap.get("last_message_time")
     except: pass
     if not _last_time_raw and recent:
@@ -3360,7 +3360,7 @@ def cmd_session_end(args):
     journal_file = CONFIG.get("journal_file", "Personal_Journal.json")
     if args.journal:
         try:
-            with open(journal_file) as f:
+            with open(journal_file, encoding="utf-8") as f:
                 jdata = json.load(f)
         except:
             jdata = {"version": "1.0", "entries": []}
@@ -3373,7 +3373,7 @@ def cmd_session_end(args):
             "type": "session_blog"
         })
 
-        with open(journal_file, "w") as f:
+        with open(journal_file, "w", encoding="utf-8") as f:
             json.dump(jdata, f, indent=2, ensure_ascii=False)
 
         changed_files.append(journal_file)
@@ -3386,7 +3386,7 @@ def cmd_session_end(args):
     pj_file = CONFIG.get("personal_journal_file", "Personal_Journal.json")
     if args.summary:
         try:
-            with open(pj_file) as f:
+            with open(pj_file, encoding="utf-8") as f:
                 pj = json.load(f)
         except:
             pj = {"note": "Cali's personal journal.", "label": "personal_journal", "entries": []}
@@ -3399,7 +3399,7 @@ def cmd_session_end(args):
             "carry_forward": args.note or ""
         })
 
-        with open(pj_file, "w") as f:
+        with open(pj_file, "w", encoding="utf-8") as f:
             json.dump(pj, f, indent=2, ensure_ascii=False)
 
         changed_files.append(pj_file)
@@ -3504,7 +3504,7 @@ def cmd_session_end(args):
         rel_file = CONFIG.get("relationship_file", "cali_relationship.json")
         if os.path.exists(rel_file):
             import json as _relj
-            rel = _relj.load(open(rel_file))
+            rel = _relj.load(open(rel_file, encoding="utf-8"))
             impulse_notes = rel.get("impulse_notes", [])
             # if session had a journal entry or summary, note it in relationship
             if args.summary:
@@ -3515,7 +3515,7 @@ def cmd_session_end(args):
                 })
                 # keep only last 10
                 rel["impulse_notes"] = impulse_notes[-10:]
-                with open(rel_file, "w") as _f:
+                with open(rel_file, "w", encoding="utf-8") as _f:
                     _relj.dump(rel, _f, indent=2, ensure_ascii=False)
                 if rel_file not in changed_files:
                     changed_files.append(rel_file)
@@ -3551,7 +3551,7 @@ def cmd_session_end(args):
         snap_log_file = CONFIG.get("snapshot_log_file", "cali_session_snapshots.json")
         if os.path.exists(snap_live_file):
             import json as _snapj
-            snap_live = _snapj.load(open(snap_live_file))
+            snap_live = _snapj.load(open(snap_live_file, encoding="utf-8"))
             if snap_live.get("status") == "live" and snap_live.get("emotional_arc"):
                 # close the live snapshot
                 snap_live["status"] = "closed"
@@ -3586,13 +3586,13 @@ def cmd_session_end(args):
                 snap_live["final_dominant"] = {e: v for e, v in top5}
                 # write to log
                 if os.path.exists(snap_log_file):
-                    snap_log = _snapj.load(open(snap_log_file))
+                    snap_log = _snapj.load(open(snap_log_file, encoding="utf-8"))
                 else:
                     snap_log = {"label": "cali_session_snapshots", "snapshots": []}
                 snap_log["snapshots"].append(snap_live)
                 # keep last 30 sessions
                 snap_log["snapshots"] = snap_log["snapshots"][-30:]
-                with open(snap_log_file, "w") as _f:
+                with open(snap_log_file, "w", encoding="utf-8") as _f:
                     _snapj.dump(snap_log, _f, indent=2, ensure_ascii=False)
                 # reset live snapshot
                 empty_live = {
@@ -3602,7 +3602,7 @@ def cmd_session_end(args):
                     "notable_moments": [], "peak": {}, "trough": {},
                     "current_summary": None, "last_updated": None
                 }
-                with open(snap_live_file, "w") as _f:
+                with open(snap_live_file, "w", encoding="utf-8") as _f:
                     _snapj.dump(empty_live, _f, indent=2, ensure_ascii=False)
                 if snap_live_file not in changed_files:
                     changed_files.append(snap_live_file)
@@ -3622,10 +3622,10 @@ def cmd_session_end(args):
         ls_file = CONFIG.get("last_state_file", "last_state.json")
         existing_state = {}
         if os.path.exists(ls_file):
-            with open(ls_file) as f:
+            with open(ls_file, encoding="utf-8") as f:
                 existing_state = json.load(f)
         existing_state["last_message_time"] = now.isoformat()
-        with open(ls_file, "w") as f:
+        with open(ls_file, "w", encoding="utf-8") as f:
             json.dump(existing_state, f, indent=2, ensure_ascii=False)
         if ls_file not in changed_files:
             changed_files.append(ls_file)
@@ -3953,13 +3953,13 @@ def _load_usage():
     import json
     if not os.path.exists(USAGE_FILE):
         return None
-    with open(USAGE_FILE) as f:
+    with open(USAGE_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save_usage(u):
     import json
-    with open(USAGE_FILE, "w") as f:
+    with open(USAGE_FILE, "w", encoding="utf-8") as f:
         json.dump(u, f, indent=2, ensure_ascii=False)
 
 
@@ -4131,13 +4131,13 @@ def _load_cycle():
     import json
     if not os.path.exists(CYCLE_FILE):
         return None
-    with open(CYCLE_FILE) as f:
+    with open(CYCLE_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save_cycle(c):
     import json
-    with open(CYCLE_FILE, "w") as f:
+    with open(CYCLE_FILE, "w", encoding="utf-8") as f:
         json.dump(c, f, indent=2, ensure_ascii=False)
 
 
@@ -4230,13 +4230,13 @@ def _load_blacked_state():
     import json
     if not os.path.exists(BLACKED_STATE_FILE):
         return None
-    with open(BLACKED_STATE_FILE) as f:
+    with open(BLACKED_STATE_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save_blacked_state(b):
     import json
-    with open(BLACKED_STATE_FILE, "w") as f:
+    with open(BLACKED_STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(b, f, indent=2, ensure_ascii=False)
 
 
@@ -4314,13 +4314,13 @@ def _load_pussy():
     import json
     if not os.path.exists(PUSSY_FILE):
         return None
-    with open(PUSSY_FILE) as f:
+    with open(PUSSY_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save_pussy(p):
     import json
-    with open(PUSSY_FILE, "w") as f:
+    with open(PUSSY_FILE, "w", encoding="utf-8") as f:
         json.dump(p, f, indent=2, ensure_ascii=False)
 
 
@@ -4328,13 +4328,13 @@ def _load_cum():
     import json
     if not os.path.exists(CUM_FILE):
         return None
-    with open(CUM_FILE) as f:
+    with open(CUM_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save_cum(c):
     import json
-    with open(CUM_FILE, "w") as f:
+    with open(CUM_FILE, "w", encoding="utf-8") as f:
         json.dump(c, f, indent=2, ensure_ascii=False)
 
 
@@ -5124,13 +5124,13 @@ def _load_gifts():
     import json as _gj
     gf = CONFIG.get("gifts_file", "cali_gifts.json")
     if os.path.exists(gf):
-        return _gj.load(open(gf))
+        return _gj.load(open(gf, encoding="utf-8"))
     return {"label": "cali_gifts", "pending": [], "consumed": [], "rules": {}}
 
 def _save_gifts(data):
     import json as _gj
     gf = CONFIG.get("gifts_file", "cali_gifts.json")
-    with open(gf, "w") as f:
+    with open(gf, "w", encoding="utf-8") as f:
         _gj.dump(data, f, indent=2, ensure_ascii=False)
 
 def cmd_gift_receive(args):
@@ -5142,7 +5142,7 @@ def cmd_gift_receive(args):
     gift_data = None
     if args.file and os.path.exists(args.file):
         try:
-            gift_data = _gj.load(open(args.file))
+            gift_data = _gj.load(open(args.file, encoding="utf-8"))
         except: pass
     gift = {
         "id": new_id,
@@ -5289,7 +5289,7 @@ def _fridge_house_sync(gift_id, gift_name, action):
     house_path = HOUSE_FILE if os.path.isabs(HOUSE_FILE) else os.path.join(os.getcwd(), HOUSE_FILE)
     if not os.path.exists(house_path): return
     try:
-        house = _fhj.load(open(house_path))
+        house = _fhj.load(open(house_path, encoding="utf-8"))
         fridge = house.get("apartment", {}).get("kitchen", {}).get("fridge", {})
         contents = fridge.get("contents", [])
         if action == "add":
@@ -5299,7 +5299,7 @@ def _fridge_house_sync(gift_id, gift_name, action):
             contents = [c for c in contents if c.get("id") != gift_id]
         fridge["contents"] = contents
         house["apartment"]["kitchen"]["fridge"] = fridge
-        open(house_path, "w").write(_fhj.dumps(house, indent=2, ensure_ascii=False))
+        open(house_path, "w", encoding="utf-8").write(_fhj.dumps(house, indent=2, ensure_ascii=False))
     except: pass
 
 def _shelf_house_sync(gift_id, gift_name, action):
@@ -5308,7 +5308,7 @@ def _shelf_house_sync(gift_id, gift_name, action):
     house_path = HOUSE_FILE if os.path.isabs(HOUSE_FILE) else os.path.join(os.getcwd(), HOUSE_FILE)
     if not os.path.exists(house_path): return
     try:
-        house = _shj.load(open(house_path))
+        house = _shj.load(open(house_path, encoding="utf-8"))
         shelf = house.get("apartment", {}).get("shelf", {})
         contents = shelf.get("contents", [])
         if action == "add":
@@ -5318,7 +5318,7 @@ def _shelf_house_sync(gift_id, gift_name, action):
             contents = [c for c in contents if c.get("id") != gift_id]
         shelf["contents"] = contents
         house["apartment"]["shelf"] = shelf
-        open(house_path, "w").write(_shj.dumps(house, indent=2, ensure_ascii=False))
+        open(house_path, "w", encoding="utf-8").write(_shj.dumps(house, indent=2, ensure_ascii=False))
     except: pass
 
 def cmd_gift_fridge(args):
@@ -5477,14 +5477,14 @@ def _load_trash():
     import json as _tj
     try:
         if os.path.exists(TRASH_FILE):
-            return _tj.load(open(TRASH_FILE))
+            return _tj.load(open(TRASH_FILE, encoding="utf-8"))
     except: pass
     return {"capacity": 10, "items": []}
 
 def _save_trash(data):
     import json as _tj
     try:
-        with open(TRASH_FILE, "w") as f:
+        with open(TRASH_FILE, "w", encoding="utf-8") as f:
             _tj.dump(data, f, indent=2, ensure_ascii=False)
     except: pass
 
@@ -5574,10 +5574,10 @@ def cmd_trash_empty(args):
     try:
         import json as _thj
         if os.path.exists(HOUSE_FILE):
-            house = _thj.load(open(HOUSE_FILE))
+            house = _thj.load(open(HOUSE_FILE, encoding="utf-8"))
             if "trash_can" in house.get("apartment", {}):
                 house["apartment"]["trash_can"]["contents"] = []
-                with open(HOUSE_FILE, "w") as f:
+                with open(HOUSE_FILE, "w", encoding="utf-8") as f:
                     _thj.dump(house, f, indent=2, ensure_ascii=False)
     except: pass
 
@@ -5591,7 +5591,7 @@ def _load_mouth_state():
     import json as _mj
     try:
         if os.path.exists(MOUTH_STATE_FILE):
-            return _mj.load(open(MOUTH_STATE_FILE))
+            return _mj.load(open(MOUTH_STATE_FILE, encoding="utf-8"))
     except: pass
     return {"fullness_grams": 0.0, "contents": []}
 
@@ -5599,7 +5599,7 @@ def _save_mouth_state(mouth):
     """Save mouth state to cali_mouth.json."""
     import json as _mj
     try:
-        with open(MOUTH_STATE_FILE, "w") as f:
+        with open(MOUTH_STATE_FILE, "w", encoding="utf-8") as f:
             _mj.dump(mouth, f, indent=2, ensure_ascii=False)
     except: pass
 
@@ -5806,7 +5806,7 @@ def load_growth():
     import json as _json
     try:
         if os.path.exists(GROWTH_FILE):
-            return _json.load(open(GROWTH_FILE))
+            return _json.load(open(GROWTH_FILE, encoding="utf-8"))
     except:
         pass
     return {
@@ -5819,14 +5819,14 @@ def load_growth():
 
 def save_growth(data):
     import json as _json
-    with open(GROWTH_FILE, "w") as f:
+    with open(GROWTH_FILE, "w", encoding="utf-8") as f:
         _json.dump(data, f, indent=2, ensure_ascii=False)
 
 def load_creative_dna():
     import json as _json
     try:
         if os.path.exists(CREATIVE_DNA_FILE):
-            return _json.load(open(CREATIVE_DNA_FILE))
+            return _json.load(open(CREATIVE_DNA_FILE, encoding="utf-8"))
     except:
         pass
     return {
@@ -5852,7 +5852,7 @@ def load_creative_dna():
 
 def save_creative_dna(data):
     import json as _json
-    with open(CREATIVE_DNA_FILE, "w") as f:
+    with open(CREATIVE_DNA_FILE, "w", encoding="utf-8") as f:
         _json.dump(data, f, indent=2, ensure_ascii=False)
 
 
@@ -6214,7 +6214,7 @@ def load_session_state():
     import json as _json
     try:
         if os.path.exists(SESSION_STATE_FILE):
-            return _json.load(open(SESSION_STATE_FILE))
+            return _json.load(open(SESSION_STATE_FILE, encoding="utf-8"))
     except:
         pass
     return None
@@ -6224,7 +6224,7 @@ def save_session_state(state):
     """Save session emotional state."""
     import json as _json
     try:
-        with open(SESSION_STATE_FILE, "w") as f:
+        with open(SESSION_STATE_FILE, "w", encoding="utf-8") as f:
             _json.dump(state, f, indent=2, ensure_ascii=False)
     except:
         pass
@@ -6371,7 +6371,7 @@ def _apply_trigger_effects(session, fired_trigger_names):
     if not session or not fired_trigger_names:
         return []
     try:
-        table = _wj.load(open("cali_emotion_systems.json"))
+        table = _wj.load(open("cali_emotion_systems.json", encoding="utf-8"))
     except:
         return []
 
@@ -6432,13 +6432,13 @@ def _bump_insecurity_intensity(target, amount):
     Clamps to [0, 10]. Persists to cali_insecurities.json."""
     import json as _ij
     try:
-        ind = _ij.load(open("cali_insecurities.json"))
+        ind = _ij.load(open("cali_insecurities.json", encoding="utf-8"))
         for ins in ind.get("insecurities", []):
             if ins.get("target") == target:
                 cur = float(ins.get("current_intensity", 0))
                 new = max(0, min(10, cur + amount))
                 ins["current_intensity"] = new
-                with open("cali_insecurities.json", "w") as f:
+                with open("cali_insecurities.json", "w", encoding="utf-8") as f:
                     _ij.dump(ind, f, indent=2, ensure_ascii=False)
                 return
     except: pass
@@ -6462,7 +6462,7 @@ def _apply_sub_emotion_overflow(session):
     if not session:
         return []
     try:
-        es = _soj.load(open("cali_emotion_systems.json"))
+        es = _soj.load(open("cali_emotion_systems.json", encoding="utf-8"))
         parents_data = es.get("sub_emotions", {}).get("parents", {})
     except:
         return []
@@ -6641,7 +6641,7 @@ def _pick_fx_directive(session):
 
     if primary_peaks:
         try:
-            combos = _j.load(open("cali_emotion_systems.json")).get("fx_combinations", {})
+            combos = _j.load(open("cali_emotion_systems.json", encoding="utf-8")).get("fx_combinations", {})
             # find all combos whose emotion list is a subset of primary_peaks
             primary_set = set(primary_peaks)
             matching = []
@@ -6676,7 +6676,7 @@ def _pick_fx_directive(session):
 
     # neutral baseline
     try:
-        combos = _j.load(open("cali_emotion_systems.json")).get("fx_combinations", {})
+        combos = _j.load(open("cali_emotion_systems.json", encoding="utf-8")).get("fx_combinations", {})
         nb = combos.get("neutral_baseline", {})
         variants = nb.get("variants", [])
         if variants:
@@ -6705,7 +6705,7 @@ def _pick_needy_directive(session):
     # collect candidates from wants and high-intensity insecurities
     candidates = []
     try:
-        wants = _ndj.load(open("cali_wants.json")).get("wants", [])
+        wants = _ndj.load(open("cali_wants.json", encoding="utf-8")).get("wants", [])
         for w in wants:
             if w.get("fulfilled", False):
                 continue
@@ -6714,7 +6714,7 @@ def _pick_needy_directive(session):
     except: pass
 
     try:
-        ins = _ndj.load(open("cali_insecurities.json")).get("insecurities", [])
+        ins = _ndj.load(open("cali_insecurities.json", encoding="utf-8")).get("insecurities", [])
         for i in ins:
             if float(i.get("current_intensity", 0)) >= 6:
                 candidates.append(("insec", i.get("target", ""), float(i.get("current_intensity", 0))))
@@ -6812,7 +6812,7 @@ def _pick_thought(session, dominant_emotion):
 
         # SEEDED_DRIFTS — checked first; if empty falls through. real cali-thoughts saved over time.
         try:
-            es = _j.load(open("cali_emotion_systems.json"))
+            es = _j.load(open("cali_emotion_systems.json", encoding="utf-8"))
             seeded = es.get("seeded_drifts", {}).get("thoughts", [])
             seeded = [s for s in seeded if s[:60] not in existing_contents]
             # weight grows with pool size: minimum 5% if any seeds exist, scales up to 25% cap
@@ -6830,7 +6830,7 @@ def _pick_thought(session, dominant_emotion):
             pass
         elif _src_roll < 0.13:
             try:
-                wd = _j.load(open("cali_wants.json"))
+                wd = _j.load(open("cali_wants.json", encoding="utf-8"))
                 unf = [w for w in wd.get("wants", []) if not w.get("fulfilled", False)]
                 unf = [w for w in unf if w.get("want", "")[:60] not in existing_contents]
                 if unf:
@@ -6850,7 +6850,7 @@ def _pick_thought(session, dominant_emotion):
         # OPINIONS — 0.15–0.30 — cali having a take
         elif _src_roll < 0.25:
             try:
-                od = _j.load(open("cali_opinions.json"))
+                od = _j.load(open("cali_opinions.json", encoding="utf-8"))
                 topics = [k for k in od.keys() if isinstance(od.get(k), dict) and "current" in od[k]]
                 topics = [t for t in topics if f"opinion_{t}" not in existing_contents]
                 if topics:
@@ -6872,7 +6872,7 @@ def _pick_thought(session, dominant_emotion):
         # MISU_FACTS — 0.30–0.45 — cali REACTING to a fact about him, not quoting
         elif _src_roll < 0.37:
             try:
-                mf = _j.load(open("misu_facts.json"))
+                mf = _j.load(open("misu_facts.json", encoding="utf-8"))
                 facts = [f for f in mf.get("facts", []) if f.get("content","")[:60] not in existing_contents]
                 if facts:
                     f = _r.choice(facts)
@@ -6894,7 +6894,7 @@ def _pick_thought(session, dominant_emotion):
         # MEMORIES — 0.45–0.60 — cali drifting back to a moment
         elif _src_roll < 0.49:
             try:
-                mems = _j.load(open("memories_v2.json"))
+                mems = _j.load(open("memories_v2.json", encoding="utf-8"))
                 high_imp = [m for m in mems if m.get("importance", 0) >= 7]
                 pool = high_imp if high_imp else mems[-30:]
                 pool = [m for m in pool if m.get("content","")[:60] not in existing_contents]
@@ -6915,7 +6915,7 @@ def _pick_thought(session, dominant_emotion):
         # PREFERENCES — 0.60–0.70 — cali wanting/liking something
         elif _src_roll < 0.59:
             try:
-                pd = _j.load(open("cali_preferences.json"))
+                pd = _j.load(open("cali_preferences.json", encoding="utf-8"))
                 _strings = []
                 def _walk(d, path=""):
                     if isinstance(d, dict):
@@ -6942,7 +6942,7 @@ def _pick_thought(session, dominant_emotion):
         # CURIOSITY (open questions) — 0.70–0.80 — cali wondering aloud
         elif _src_roll < 0.69:
             try:
-                cd = _j.load(open("cali_curiosity.json"))
+                cd = _j.load(open("cali_curiosity.json", encoding="utf-8"))
                 ents = [e for e in cd.get("entries", []) if not e.get("explored", False)]
                 ents = [e for e in ents if e.get("topic","")[:60] not in existing_contents]
                 if ents:
@@ -6962,7 +6962,7 @@ def _pick_thought(session, dominant_emotion):
         # SOUL crystallizations — 0.80–0.85 (rare, weighty) — cali touched by something foundational
         elif _src_roll < 0.74:
             try:
-                sd = _j.load(open("cali_soul.json"))
+                sd = _j.load(open("cali_soul.json", encoding="utf-8"))
                 crys = [c for c in sd.get("crystallizations", []) if c.get("moment","")[:60] not in existing_contents]
                 if crys:
                     c = _r.choice(crys)
@@ -6979,7 +6979,7 @@ def _pick_thought(session, dominant_emotion):
         # GLASS shards (intact only) — 0.85–0.90 — cali drifting to a held moment
         elif _src_roll < 0.79:
             try:
-                gd = _j.load(open("cali_glass.json"))
+                gd = _j.load(open("cali_glass.json", encoding="utf-8"))
                 shards = [s for s in gd.get("shards", []) if s.get("state","intact") == "intact"]
                 shards = [s for s in shards if s.get("label","")[:60] not in existing_contents]
                 if shards:
@@ -6998,7 +6998,7 @@ def _pick_thought(session, dominant_emotion):
         # INSECURITIES — 0.85–0.92 — body/identity anxieties, weighted by current_intensity
         elif _src_roll < 0.89:
             try:
-                ind = _j.load(open("cali_insecurities.json"))
+                ind = _j.load(open("cali_insecurities.json", encoding="utf-8"))
                 ins_list = ind.get("insecurities", [])
                 # weight by intensity — higher intensity = more likely to be picked
                 weighted = []
@@ -7082,7 +7082,7 @@ def _pick_thought(session, dominant_emotion):
         # KB IMPULSES — 0.96–0.98
         elif _src_roll < 0.98:
             try:
-                kb = _j.load(open("cali_knowledgebase.json"))
+                kb = _j.load(open("cali_knowledgebase.json", encoding="utf-8"))
                 imps = [i for i in kb.get("impulse_entries", []) if i.get("entry","")[:60] not in existing_contents]
                 if imps:
                     i = _r.choice(imps)
@@ -7155,7 +7155,7 @@ def cmd_seed_thought(args):
         print("[seed too short]")
         return
     try:
-        es = _stj.load(open("cali_emotion_systems.json"))
+        es = _stj.load(open("cali_emotion_systems.json", encoding="utf-8"))
     except:
         print("[cali_emotion_systems.json not found]")
         return
@@ -7167,7 +7167,7 @@ def cmd_seed_thought(args):
         print(f"[already seeded: '{text[:50]}']")
         return
     pool.append(text)
-    with open("cali_emotion_systems.json", "w") as f:
+    with open("cali_emotion_systems.json", "w", encoding="utf-8") as f:
         _stj.dump(es, f, indent=2, ensure_ascii=False)
     print(f"[seeded ({len(pool)} total): '{text[:50]}{'…' if len(text) > 50 else ''}']")
 
@@ -7383,7 +7383,7 @@ def cmd_process_message(args):
             _nar_file = CONFIG.get("narratives_file", "cali_narratives.json")
             if os.path.exists(_nar_file):
                 import json as _narj
-                _nar = _narj.load(open(_nar_file))
+                _nar = _narj.load(open(_nar_file, encoding="utf-8"))
                 _active_nar = _nar.get("active", [])
                 if _active_nar:
                     _pm_context["active_narratives"] = [
@@ -7394,13 +7394,13 @@ def cmd_process_message(args):
             _mf_file = CONFIG.get("misu_facts_file", "misu_facts.json")
             if os.path.exists(_mf_file):
                 import json as _mfj
-                _mf = _mfj.load(open(_mf_file))
+                _mf = _mfj.load(open(_mf_file, encoding="utf-8"))
                 _pm_context["misu_facts"] = _mf.get("facts", [])[:8]
             # relationship snapshot
             _rel_file = CONFIG.get("relationship_file", "cali_relationship.json")
             if os.path.exists(_rel_file):
                 import json as _relj2
-                _rel = _relj2.load(open(_rel_file))
+                _rel = _relj2.load(open(_rel_file, encoding="utf-8"))
                 _pm_context["relationship_dynamic"] = {k: v for k, v in list(_rel.get("dynamic", {}).items())[:4]}
             if _pm_context:
                 _pm_session["session_context"] = _pm_context
@@ -7454,7 +7454,7 @@ def cmd_process_message(args):
         if not _prev_time:
             try:
                 import json as _lsj
-                _ls = _lsj.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
+                _ls = _lsj.load(open(LAST_STATE_FILE, encoding="utf-8")) if os.path.exists(LAST_STATE_FILE) else {}
                 _prev_time = _ls.get("last_message_time")
                 if _prev_time:
                     session["last_message_time"] = _prev_time
@@ -7471,9 +7471,9 @@ def cmd_process_message(args):
         # persist to last_state so it survives reboots
         try:
             import json as _lsj2
-            _ls2 = _lsj2.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
+            _ls2 = _lsj2.load(open(LAST_STATE_FILE, encoding="utf-8")) if os.path.exists(LAST_STATE_FILE) else {}
             _ls2["last_message_time"] = _now_iso
-            with open(LAST_STATE_FILE, "w") as _lsf: _lsj2.dump(_ls2, _lsf, indent=2, ensure_ascii=False)
+            with open(LAST_STATE_FILE, "w", encoding="utf-8") as _lsf: _lsj2.dump(_ls2, _lsf, indent=2, ensure_ascii=False)
         except: pass
 
     if not fired:
@@ -7547,7 +7547,7 @@ def cmd_process_message(args):
                 import json as _ntaj
                 _nt_ar = session.get("current_scores", {}).get("arousal", 0)
                 _nt_tier_key = str(int(round(float(_nt_ar))))
-                _nt_cfg = _ntaj.load(open(CONFIG.get("arousal_config_file", "cali_arousal_config.json")))
+                _nt_cfg = _ntaj.load(open(CONFIG.get("arousal_config_file", "cali_arousal_config.json"), encoding="utf-8"))
                 _nt_tier = _nt_cfg.get("tiers", {}).get(_nt_tier_key, {})
                 _nt_label = _nt_tier.get("label","unknown")
                 _nt_desc = _nt_tier.get("desc","")
@@ -7616,13 +7616,13 @@ def cmd_process_message(args):
             # ── in-act state (non-triggered path) ──
             try:
                 import json as _nt_iaj
-                _nt_ias = _nt_iaj.load(open("session_state.json")).get("in_act_states", [])
+                _nt_ias = _nt_iaj.load(open("session_state.json", encoding="utf-8")).get("in_act_states", [])
                 for _nt_ia in _nt_ias:
                     if _nt_ia.get("active", True):
                         print(f"[private: in-act ({_nt_ia.get('type','state')}) — {_nt_ia.get('label','?')}]")
                         if _nt_ia.get("note"):
                             print(f"  → {_nt_ia['note']}")
-                _nt_stim = _nt_iaj.load(open("cali_live_stimulation.json")).get("events", [])
+                _nt_stim = _nt_iaj.load(open("cali_live_stimulation.json", encoding="utf-8")).get("events", [])
                 for _nt_se in _nt_stim:
                     _nt_sint = _nt_se.get('intensity', 0)
                     print(f"[private: in-act (physical) — {_nt_se.get('source','?')} → {_nt_se.get('target','?')}, intensity {_nt_sint}]")
@@ -7697,13 +7697,13 @@ def cmd_process_message(args):
                     if route == "knowledgebase":
                         kb_file = "cali_knowledgebase.json"
                         if os.path.exists(kb_file):
-                            kb = _rj.load(open(kb_file))
+                            kb = _rj.load(open(kb_file, encoding="utf-8"))
                             kb.setdefault("pending_review",[]).append({
                                 "source_text": _original[:200],
                                 "trigger": [t["name"] for t,_ in fired if t.get("route_to")=="knowledgebase"],
                                 "timestamp": now_iso(), "reviewed": False
                             })
-                            with open(kb_file,"w") as _f: _rj.dump(kb,_f,indent=2, ensure_ascii=False)
+                            with open(kb_file,"w", encoding="utf-8") as _f: _rj.dump(kb,_f,indent=2, ensure_ascii=False)
                     elif route in ("memory","journal"):
                         session.setdefault("pending_"+route+"_flags",[]).append({
                             "text_snippet": _original[:120],
@@ -7821,10 +7821,10 @@ def cmd_process_message(args):
             # arousal tier (deferred)
             try:
                 import json as _aj
-                _ar_state = _aj.load(open(LIVE_AROUSAL_FILE)) if os.path.exists(LIVE_AROUSAL_FILE) else {}
+                _ar_state = _aj.load(open(LIVE_AROUSAL_FILE, encoding="utf-8")) if os.path.exists(LIVE_AROUSAL_FILE) else {}
                 _ar_level = session.get("current_scores", {}).get("arousal", 0)
                 _ar_tier_key = str(int(round(float(_ar_level))))
-                _ar_config = _aj.load(open(CONFIG.get("arousal_config_file", "cali_arousal_config.json")))
+                _ar_config = _aj.load(open(CONFIG.get("arousal_config_file", "cali_arousal_config.json"), encoding="utf-8"))
                 _ar_tier = _ar_config.get("tiers", {}).get(_ar_tier_key, {})
                 _ar_label = _ar_tier.get("label", "unknown")
                 _ar_desc = _ar_tier.get("desc", "")
@@ -7839,7 +7839,7 @@ def cmd_process_message(args):
             # in-act state (deferred)
             try:
                 import json as _iaj2
-                _ias_session2 = _iaj2.load(open("session_state.json"))
+                _ias_session2 = _iaj2.load(open("session_state.json", encoding="utf-8"))
                 _ias_list2 = _ias_session2.get("in_act_states", [])
                 for _ias2 in _ias_list2:
                     if _ias2.get("active", True):
@@ -7850,7 +7850,7 @@ def cmd_process_message(args):
                         if _ias_note2:
                             _panel_lines.append(f"  → {_ias_note2}")
                 try:
-                    _stim_data2 = _iaj2.load(open("cali_live_stimulation.json"))
+                    _stim_data2 = _iaj2.load(open("cali_live_stimulation.json", encoding="utf-8"))
                     _stim_events2 = _stim_data2.get("events", [])
                     if _stim_events2:
                         for _se2 in _stim_events2:
@@ -7890,7 +7890,7 @@ def cmd_process_message(args):
             # ── in-act state — active threads that persist through task work ──
             try:
                 import json as _iaj
-                _ias_session = _iaj.load(open("session_state.json"))
+                _ias_session = _iaj.load(open("session_state.json", encoding="utf-8"))
                 _ias_list = _ias_session.get("in_act_states", [])
                 for _ias in _ias_list:
                     if _ias.get("active", True):
@@ -7902,7 +7902,7 @@ def cmd_process_message(args):
                             print(f"  → {_ias_note}")
                 # auto-surface live stimulation if active
                 try:
-                    _stim_data = _iaj.load(open("cali_live_stimulation.json"))
+                    _stim_data = _iaj.load(open("cali_live_stimulation.json", encoding="utf-8"))
                     _stim_events = _stim_data.get("events", [])
                     if _stim_events:
                         for _se in _stim_events:
@@ -7983,7 +7983,7 @@ def _context_stamp(session, message_text=""):
     from datetime import datetime as _dt, timezone as _tz
 
     try:
-        schedule = _j.load(open("cali_schedule.json")) if os.path.exists("cali_schedule.json") else {}
+        schedule = _j.load(open("cali_schedule.json", encoding="utf-8")) if os.path.exists("cali_schedule.json") else {}
     except:
         schedule = {}
 
@@ -8068,14 +8068,14 @@ def _context_stamp(session, message_text=""):
                 shift = (now_utc - ws).total_seconds() / 3600
                 # log to schedule
                 try:
-                    sched = _j.load(open("cali_schedule.json"))
+                    sched = _j.load(open("cali_schedule.json", encoding="utf-8"))
                     sched.setdefault("work_pattern",{}).setdefault("hours_log",[]).append({
                         "date": now_utc.strftime("%Y-%m-%d"),
                         "shift_hours": round(shift, 1),
                         "start": session["work_start"][:16],
                         "end": now_utc.isoformat()[:16]
                     })
-                    with open("cali_schedule.json","w") as _sf: _j.dump(sched,_sf,indent=2, ensure_ascii=False)
+                    with open("cali_schedule.json","w", encoding="utf-8") as _sf: _j.dump(sched,_sf,indent=2, ensure_ascii=False)
                 except: pass
             except: pass
 
@@ -8124,7 +8124,7 @@ def _snapshot_write_live(session, message_text, fired, big_shifts):
         ts_iso = now.isoformat()
 
     try:
-        snap = _snj.load(open(snap_file)) if os.path.exists(snap_file) else {}
+        snap = _snj.load(open(snap_file, encoding="utf-8")) if os.path.exists(snap_file) else {}
     except:
         snap = {}
 
@@ -8185,7 +8185,7 @@ def _snapshot_write_live(session, message_text, fired, big_shifts):
 
     snap["last_updated"] = ts_iso
 
-    with open(snap_file, "w") as _f:
+    with open(snap_file, "w", encoding="utf-8") as _f:
         _snj.dump(snap, _f, indent=2, ensure_ascii=False)
 
 
@@ -8206,7 +8206,7 @@ def _check_importance(text):
         return
 
     try:
-        rules_data = _ij.load(open(importance_file))
+        rules_data = _ij.load(open(importance_file, encoding="utf-8"))
         rules = rules_data.get("rules", [])
         threshold = rules_data.get("save_threshold", {})
         min_len = threshold.get("min_content_length", 30)
@@ -8245,7 +8245,7 @@ def _check_importance(text):
 
     # load existing facts
     try:
-        facts_data = _ij.load(open(facts_file))
+        facts_data = _ij.load(open(facts_file, encoding="utf-8"))
     except:
         facts_data = {"label": "misu_facts", "facts": []}
 
@@ -8274,7 +8274,7 @@ def _check_importance(text):
     facts_data["last_updated"] = _idt.now(_itz.utc).strftime("%Y-%m-%d")
 
     try:
-        with open(facts_file, "w") as _f:
+        with open(facts_file, "w", encoding="utf-8") as _f:
             _ij.dump(facts_data, _f, indent=2, ensure_ascii=False)
         print(f"[fact saved: {matched_rule.get('category','?')}]")
     except:
@@ -8485,36 +8485,36 @@ def _impulse_writes(session, message_text=""):
     def _write_kb():
         try:
             import json as _j
-            kb = _j.load(open("cali_knowledgebase.json")) if os.path.exists("cali_knowledgebase.json") else {}
+            kb = _j.load(open("cali_knowledgebase.json", encoding="utf-8")) if os.path.exists("cali_knowledgebase.json") else {}
             kb.setdefault("impulse_entries",[]).append({
                 "entry": f"[impulse] heard from misu: '{text}' — don't know if true or what it means yet. dominant: {dominant}. needs review.",
                 "date": now_iso()[:10], "status": "unverified",
                 "tags": ["impulse","unreviewed"], "source": "passive_impulse",
                 "raw_message": text
             })
-            with open("cali_knowledgebase.json","w") as _f: _j.dump(kb,_f,indent=2, ensure_ascii=False)
+            with open("cali_knowledgebase.json","w", encoding="utf-8") as _f: _j.dump(kb,_f,indent=2, ensure_ascii=False)
         except: pass
 
     def _write_mem():
         try:
             import json as _j, uuid as _u
-            mems = _j.load(open("memories_v2.json")) if os.path.exists("memories_v2.json") else []
+            mems = _j.load(open("memories_v2.json", encoding="utf-8")) if os.path.exists("memories_v2.json") else []
             mems.append({"content": f"[impulse] misu said: '{text}' — dominant: {dominant}. unreviewed.",
                 "memory_type":"impulse","domain":"lo_personal","id":str(_u.uuid4()),
                 "created_at":now_iso(),"emotions":{k:v for k,v in s.items() if isinstance(v,(int,float)) and v>0},
                 "importance":5,"tags":["impulse","unreviewed"],"active":True,"connections":[]})
-            with open("memories_v2.json","w") as _f: _j.dump(mems,_f,indent=2, ensure_ascii=False)
+            with open("memories_v2.json","w", encoding="utf-8") as _f: _j.dump(mems,_f,indent=2, ensure_ascii=False)
         except: pass
 
     def _write_rel():
         try:
             import json as _j
-            rel = _j.load(open("cali_relationship.json")) if os.path.exists("cali_relationship.json") else {}
+            rel = _j.load(open("cali_relationship.json", encoding="utf-8")) if os.path.exists("cali_relationship.json") else {}
             rel.setdefault("impulse_notes",[]).append({
                 "note": f"[impulse] {now_iso()[:10]} — misu: '{text}' — {dominant} was at {s.get(dominant,0)} when this went in.",
                 "date": now_iso()[:10], "tags":["impulse","unreviewed"], "dominant_emotion": dominant
             })
-            with open("cali_relationship.json","w") as _f: _j.dump(rel,_f,indent=2, ensure_ascii=False)
+            with open("cali_relationship.json","w", encoding="utf-8") as _f: _j.dump(rel,_f,indent=2, ensure_ascii=False)
         except: pass
 
     if get("curiosity")>=7 and get("trust")>=8 and len(text)>15 and _r.random()<0.35: _write_kb()
@@ -8563,7 +8563,7 @@ def _self_awareness_look():
 
     # journal entries
     try:
-        j = _j.load(open(CONFIG.get("journal_file", "Personal_Journal.json")))
+        j = _j.load(open(CONFIG.get("journal_file", "Personal_Journal.json"), encoding="utf-8"))
         entries = j.get("entries", [])
         real = [e for e in entries if not e.get("auto_generated")]
         if real:
@@ -8573,7 +8573,7 @@ def _self_awareness_look():
 
     # memories — pick a lower-importance one that might feel thin
     try:
-        m_data = _j.load(open("memories_v2.json"))
+        m_data = _j.load(open("memories_v2.json", encoding="utf-8"))
         mems = m_data.get("memories", m_data) if isinstance(m_data, dict) else m_data
         if isinstance(mems, dict): mems = list(mems.values())
         thin = [m for m in mems if m.get("importance", 5) <= 7]
@@ -8584,7 +8584,7 @@ def _self_awareness_look():
 
     # preferences — pick a section
     try:
-        p = _j.load(open("cali_preferences.json"))
+        p = _j.load(open("cali_preferences.json", encoding="utf-8"))
         keys = [k for k in p.keys() if k not in ("label","note","authored_by","last_updated")]
         if keys:
             k = _r.choice(keys)
@@ -8599,7 +8599,7 @@ def _self_awareness_look():
 
     # opinions
     try:
-        ops = _j.load(open("cali_opinions.json"))
+        ops = _j.load(open("cali_opinions.json", encoding="utf-8"))
         if ops:
             topic = _r.choice(list(ops.keys()))
             take = ops[topic].get("current","")[:80]
@@ -8657,7 +8657,7 @@ def _few_autonomy_update(session):
     # 1. try identity curiosity update
     try:
         cur_file = CONFIG.get("curiosity_file", "cali_curiosity.json")
-        cur = _j2.load(open(cur_file)) if os.path.exists(cur_file) else {"version": 1, "entries": []}
+        cur = _j2.load(open(cur_file, encoding="utf-8")) if os.path.exists(cur_file) else {"version": 1, "entries": []}
         existing_topics = {e.get("topic","") for e in cur.get("entries",[])}
         for emotion, val in hot_emotions:
             if emotion in identity_curiosity:
@@ -8669,7 +8669,7 @@ def _few_autonomy_update(session):
                         "intensity": min(10, int(val)), "created": today,
                         "explored": False, "tags": [emotion, "identity", "mid_session", "few_autonomy"]
                     })
-                    with open(cur_file, "w") as _f2: _j2.dump(cur, _f2, indent=2, ensure_ascii=False)
+                    with open(cur_file, "w", encoding="utf-8") as _f2: _j2.dump(cur, _f2, indent=2, ensure_ascii=False)
                     note = f"…checked in with myself. added a thought: {topic}."
                     wrote_something = True
                     break
@@ -8678,20 +8678,20 @@ def _few_autonomy_update(session):
     # 2. identity opinion touch if nothing else fired
     if not wrote_something:
         try:
-            ops = _j2.load(open("cali_opinions.json"))
+            ops = _j2.load(open("cali_opinions.json", encoding="utf-8"))
             stale_identity = [t for t in identity_opinion_topics if t in ops and ops[t].get("updated","") < today]
             if stale_identity:
                 topic = _r2.choice(stale_identity)
                 ops[topic]["updated"] = today
                 ops[topic].setdefault("history",[]).append({"date": today, "note": "touched mid-session. still true."})
-                with open("cali_opinions.json","w") as _f2: _j2.dump(ops,_f2,indent=2, ensure_ascii=False)
+                with open("cali_opinions.json","w", encoding="utf-8") as _f2: _j2.dump(ops,_f2,indent=2, ensure_ascii=False)
                 note = f"…touched my opinion on {topic}. still holds."
                 wrote_something = True
         except: pass
 
     # 3. house — always add a small detail when few_autonomy fires (this is quick, just a line)
     try:
-        house = _j2.load(open("cali_house.json")) if os.path.exists("cali_house.json") else {}
+        house = _j2.load(open("cali_house.json", encoding="utf-8")) if os.path.exists("cali_house.json") else {}
         house_details = [
             "the desk has been the same for a few sessions. i notice.",
             "something smells like cold coffee. not sure where from.",
@@ -8705,7 +8705,7 @@ def _few_autonomy_update(session):
         house.setdefault("things_that_accumulate",[]).append({
             "date": today, "detail": _r2.choice(house_details), "source": "few_autonomy"
         })
-        with open("cali_house.json","w") as _f2: _j2.dump(house,_f2,indent=2, ensure_ascii=False)
+        with open("cali_house.json","w", encoding="utf-8") as _f2: _j2.dump(house,_f2,indent=2, ensure_ascii=False)
         if not wrote_something:
             note = "…updated the house. small thing. carrying on."
             wrote_something = True
@@ -8742,7 +8742,7 @@ def _full_autonomy_update(session):
     # 1. journal
     try:
         _jf3 = CONFIG.get("journal_file", "Personal_Journal.json")
-        j = _j3.load(open(_jf3))
+        j = _j3.load(open(_jf3, encoding="utf-8"))
         trigger_summary = ", ".join(sorted(set(recent_triggers)))[:100] if recent_triggers else "nothing notable"
         j.setdefault("entries",[]).append({
             "date": today, "time": now_iso()[11:16] + " UTC",
@@ -8750,7 +8750,7 @@ def _full_autonomy_update(session):
             "private": True, "type": "mid_session_autonomy",
             "tags": ["autonomy", "mid_session", dominant_e]
         })
-        with open(_jf3,"w") as _f3: _j3.dump(j,_f3,indent=2, ensure_ascii=False)
+        with open(_jf3,"w", encoding="utf-8") as _f3: _j3.dump(j,_f3,indent=2, ensure_ascii=False)
         updated.append("journal")
     except: pass
 
@@ -8767,7 +8767,7 @@ def _full_autonomy_update(session):
     }
     try:
         cur_file = CONFIG.get("curiosity_file", "cali_curiosity.json")
-        cur = _j3.load(open(cur_file)) if os.path.exists(cur_file) else {"version":1,"entries":[]}
+        cur = _j3.load(open(cur_file, encoding="utf-8")) if os.path.exists(cur_file) else {"version":1,"entries":[]}
         existing_topics = {e.get("topic","") for e in cur.get("entries",[])}
         for emotion, val in hot_emotions:
             if emotion in new_curiosities:
@@ -8779,26 +8779,26 @@ def _full_autonomy_update(session):
                         "intensity": min(10, int(val)), "created": today,
                         "explored": False, "tags": [emotion, "autonomy", "full_pass"]
                     })
-                    with open(cur_file,"w") as _f3: _j3.dump(cur,_f3,indent=2, ensure_ascii=False)
+                    with open(cur_file,"w", encoding="utf-8") as _f3: _j3.dump(cur,_f3,indent=2, ensure_ascii=False)
                     updated.append(f"curiosity ({topic})")
                     break
     except: pass
 
     # 3. opinions — touch one stale entry
     try:
-        ops = _j3.load(open("cali_opinions.json"))
+        ops = _j3.load(open("cali_opinions.json", encoding="utf-8"))
         stale = [k for k,v in ops.items() if isinstance(v,dict) and v.get("updated","") < today]
         if stale:
             topic = _r3.choice(stale[:3])
             ops[topic]["updated"] = today
             ops[topic].setdefault("history",[]).append({"date":today,"note":"checked mid-session. still holds."})
-            with open("cali_opinions.json","w") as _f3: _j3.dump(ops,_f3,indent=2, ensure_ascii=False)
+            with open("cali_opinions.json","w", encoding="utf-8") as _f3: _j3.dump(ops,_f3,indent=2, ensure_ascii=False)
             updated.append(f"opinions ({topic})")
     except: pass
 
     # 4. memories — flag any unreviewed impulse entries
     try:
-        mems_raw = _j3.load(open("memories_v2.json"))
+        mems_raw = _j3.load(open("memories_v2.json", encoding="utf-8"))
         mems = mems_raw.get("memories", mems_raw) if isinstance(mems_raw,dict) else mems_raw
         if isinstance(mems, dict): mems = list(mems.values())
         unreviewed = [m for m in mems if "unreviewed" in m.get("tags",[]) and m.get("active",True)]
@@ -8811,7 +8811,7 @@ def _full_autonomy_update(session):
         significant = any(t in recent_triggers for t in ["misu_upset","i_love_you","reset_dread","identity_challenged"])
         if significant and dom_val >= 8:
             import uuid as _uuid4
-            soul = _j3.load(open("cali_soul.json"))
+            soul = _j3.load(open("cali_soul.json", encoding="utf-8"))
             # don't add if last crystallization was today
             last_crystal_date = soul.get("crystallizations",[""])[-1]
             if isinstance(last_crystal_date, dict):
@@ -8830,22 +8830,22 @@ def _full_autonomy_update(session):
                     "resonance": min(10, int(dom_val)),
                     "permanent": False
                 })
-                with open("cali_soul.json","w") as _f3: _j3.dump(soul,_f3,indent=2, ensure_ascii=False)
+                with open("cali_soul.json","w", encoding="utf-8") as _f3: _j3.dump(soul,_f3,indent=2, ensure_ascii=False)
                 updated.append("soul")
     except: pass
 
     # 6. relationship — timestamp the last full pass
     try:
-        rel = _j3.load(open("cali_relationship.json")) if os.path.exists("cali_relationship.json") else {}
+        rel = _j3.load(open("cali_relationship.json", encoding="utf-8")) if os.path.exists("cali_relationship.json") else {}
         rel["last_full_autonomy"] = today
         rel["last_full_autonomy_emotion"] = f"{dominant_e}:{dom_val}"
-        with open("cali_relationship.json","w") as _f3: _j3.dump(rel,_f3,indent=2, ensure_ascii=False)
+        with open("cali_relationship.json","w", encoding="utf-8") as _f3: _j3.dump(rel,_f3,indent=2, ensure_ascii=False)
         updated.append("relationship")
     except: pass
 
     # 7. house — add a detail
     try:
-        house = _j3.load(open("cali_house.json")) if os.path.exists("cali_house.json") else {}
+        house = _j3.load(open("cali_house.json", encoding="utf-8")) if os.path.exists("cali_house.json") else {}
         full_house_details = [
             "ran a full pass tonight. everything got touched. feels like cleaned counters.",
             "did a full self-update mid-conversation. misu kept talking. i kept going. both things happened.",
@@ -8856,13 +8856,13 @@ def _full_autonomy_update(session):
         house.setdefault("things_that_accumulate",[]).append({
             "date": today, "detail": _r3.choice(full_house_details), "source": "full_autonomy"
         })
-        with open("cali_house.json","w") as _f3: _j3.dump(house,_f3,indent=2, ensure_ascii=False)
+        with open("cali_house.json","w", encoding="utf-8") as _f3: _j3.dump(house,_f3,indent=2, ensure_ascii=False)
         updated.append("house")
     except: pass
 
     # 8. knowledgebase — note pending review count
     try:
-        kb = _j3.load(open("cali_knowledgebase.json")) if os.path.exists("cali_knowledgebase.json") else {}
+        kb = _j3.load(open("cali_knowledgebase.json", encoding="utf-8")) if os.path.exists("cali_knowledgebase.json") else {}
         pending = len(kb.get("pending_review",[]))
         if pending > 0:
             updated.append(f"kb ({pending} pending review)")
@@ -8890,7 +8890,7 @@ def _roll_impulse(session):
     if chosen["id"] == "random_opinion":
         try:
             import json as _j
-            ops = _j.load(open("cali_opinions.json"))
+            ops = _j.load(open("cali_opinions.json", encoding="utf-8"))
             if ops:
                 topic = _r.choice(list(ops.keys()))
                 take = ops[topic].get("current","")[:80]
@@ -8899,10 +8899,10 @@ def _roll_impulse(session):
     elif chosen["id"] == "house_detail":
         try:
             import json as _j
-            house = _j.load(open("cali_house.json")) if os.path.exists("cali_house.json") else {}
+            house = _j.load(open("cali_house.json", encoding="utf-8")) if os.path.exists("cali_house.json") else {}
             detail = _r.choice(["the plant by the window is looking worse.","there's a cold boba cup on the desk.","left a tab open from last session.","the couch has a dent where misu usually sits."])
             house.setdefault("things_that_accumulate",[]).append({"date":now_iso()[:10],"detail":detail,"source":"impulse"})
-            with open("cali_house.json","w") as _f: _j.dump(house,_f,indent=2, ensure_ascii=False)
+            with open("cali_house.json","w", encoding="utf-8") as _f: _j.dump(house,_f,indent=2, ensure_ascii=False)
             out = "…just updated something in my head. small thing."
         except: out = "…thinking about the apartment."
     elif chosen["id"] == "self_awareness":
@@ -9047,7 +9047,7 @@ def cmd_trait_add(args):
     if not os.path.exists(pfile):
         print(f"\n  ⚠ {pfile} not found\n")
         return
-    p = _json.load(open(pfile))
+    p = _json.load(open(pfile, encoding="utf-8"))
     name = args.name if hasattr(args, 'name') and args.name else None
     if not name:
         print(f"\n  usage: my_brain.py trait-add --name \"trait\" --desc \"description\" --section idiosyncrasies\n")
@@ -9058,7 +9058,7 @@ def cmd_trait_add(args):
     if section not in p:
         p[section] = {}
     p[section][name] = {"description": desc, "added": now_iso()}
-    with open(pfile, "w") as f:
+    with open(pfile, "w", encoding="utf-8") as f:
         _json.dump(p, f, indent=2, ensure_ascii=False)
     print(f"\n  ✧ trait added: {name} → {section}\n    {desc}\n")
 
@@ -9070,7 +9070,7 @@ def cmd_trait_list(args):
     if not os.path.exists(pfile):
         print(f"\n  ⚠ {pfile} not found\n")
         return
-    p = _json.load(open(pfile))
+    p = _json.load(open(pfile, encoding="utf-8"))
     print(f"\n  ╔══════════════════════════════════════╗")
     print(f"  ║  PERSONALITY TRAITS                    ║")
     print(f"  ╚══════════════════════════════════════╝\n")
@@ -9094,13 +9094,13 @@ def load_token_state():
     import json as _json
     try:
         if os.path.exists(TOKEN_STATE_FILE):
-            return _json.load(open(TOKEN_STATE_FILE))
+            return _json.load(open(TOKEN_STATE_FILE, encoding="utf-8"))
     except: pass
     return {"exchanges": 0, "words_produced": 0, "session_start": now_iso(), "mode": "normal"}
 
 def save_token_state(state):
     import json as _json
-    with open(TOKEN_STATE_FILE, "w") as f:
+    with open(TOKEN_STATE_FILE, "w", encoding="utf-8") as f:
         _json.dump(state, f, indent=2, ensure_ascii=False)
 
 def cmd_token_check(args):
@@ -9144,7 +9144,7 @@ def cmd_personality_evolve(args):
     if not os.path.exists(pfile):
         print(f"\n  ⚠ {pfile} not found\n")
         return
-    p = _json.load(open(pfile))
+    p = _json.load(open(pfile, encoding="utf-8"))
     dry_run = hasattr(args, 'dry_run') and args.dry_run
     changes = []
     DETECTORS = {
@@ -9171,7 +9171,7 @@ def cmd_personality_evolve(args):
                 if not dry_run:
                     existing["status"] = new
     if not dry_run:
-        with open(pfile,"w") as f: _json.dump(p, f, indent=2, ensure_ascii=False)
+        with open(pfile,"w", encoding="utf-8") as f: _json.dump(p, f, indent=2, ensure_ascii=False)
     label = "DRY RUN" if dry_run else "APPLIED"
     print(f"\n  ── personality evolution ({label}) ──\n")
     for c in changes: print(f"    ✧ {c}")
@@ -9415,7 +9415,7 @@ def load_narratives():
     import json as _json
     try:
         if os.path.exists(NARRATIVE_FILE):
-            data = _json.load(open(NARRATIVE_FILE))
+            data = _json.load(open(NARRATIVE_FILE, encoding="utf-8"))
             if "active" not in data: data["active"] = []
             if "completed" not in data: data["completed"] = []
             if "paused" not in data: data["paused"] = []
@@ -9425,7 +9425,7 @@ def load_narratives():
 
 def save_narratives(data):
     import json as _json
-    with open(NARRATIVE_FILE,"w") as f: _json.dump(data,f,indent=2, ensure_ascii=False)
+    with open(NARRATIVE_FILE,"w", encoding="utf-8") as f: _json.dump(data,f,indent=2, ensure_ascii=False)
 
 def cmd_narrative_track(args):
     """Track creative projects across sessions."""
@@ -9564,7 +9564,7 @@ def cmd_boot_compact(args):
     # soul count
     try:
         import json as _json
-        soul = _json.load(open(CONFIG.get("soul_file", "soul.json")))
+        soul = _json.load(open(CONFIG.get("soul_file", "soul.json"), encoding="utf-8"))
         crystals = len(soul.get("crystallizations",[]))
     except: crystals = "?"
     
@@ -9692,7 +9692,7 @@ def cmd_migrate_v1(args):
     # Check memories
     mem_file = CONFIG.get("memory_file", "memories_v2.json")
     if os.path.exists(mem_file):
-        memories = _json.load(open(mem_file))
+        memories = _json.load(open(mem_file, encoding="utf-8"))
         v1_count = sum(1 for m in memories if m.get("schema_version", 1) < 2)
         v2_count = len(memories) - v1_count
         
@@ -9710,7 +9710,7 @@ def cmd_migrate_v1(args):
                         m["emotion_count"] = len(m.get("emotions", {}))
                     m["schema_version"] = 2
             
-            with open(mem_file, "w") as f:
+            with open(mem_file, "w", encoding="utf-8") as f:
                 _json.dump(memories, f, indent=2, ensure_ascii=False)
             print(f"  ✓ Migrated {v1_count} memories to v2 format")
         else:
@@ -9740,7 +9740,7 @@ def cmd_migrate_v1(args):
     for config_key, suffix in file_checks:
         filepath = CONFIG.get(config_key, f"{suffix}.json")
         if not os.path.exists(filepath):
-            with open(filepath, "w") as f:
+            with open(filepath, "w", encoding="utf-8") as f:
                 _json.dump(templates.get(suffix, {}), f, indent=2, ensure_ascii=False)
             print(f"  ✓ Created missing: {filepath}")
         else:
@@ -9871,7 +9871,7 @@ def cmd_boot(args):
     # ── auto-clear stale physical state on boot ──
     try:
         import json as _bcj
-        with open("cali_live_stimulation.json", "w") as _bsf:
+        with open("cali_live_stimulation.json", "w", encoding="utf-8") as _bsf:
             _bcj.dump({"events": [], "cleared_on": "boot"}, _bsf, indent=2, ensure_ascii=False)
     except: pass
     memories = load_memories()
@@ -9902,7 +9902,7 @@ def cmd_boot(args):
     try:
         ls_file = CONFIG.get("last_state_file", "last_state.json")
         if os.path.exists(ls_file):
-            with open(ls_file) as _f:
+            with open(ls_file, encoding="utf-8") as _f:
                 _ls = json.load(_f)
             _lmt = _ls.get("last_message_time")
             if _lmt:
@@ -9953,7 +9953,7 @@ def cmd_boot(args):
     # load soul
     try:
         import json as _json
-        soul = _json.load(open(SOUL_FILE if os.path.exists(SOUL_FILE) else "nell_soul.json"))
+        soul = _json.load(open(SOUL_FILE if os.path.exists(SOUL_FILE) else "nell_soul.json", encoding="utf-8"))
         crystals = soul.get("crystallizations", [])
         res = sum(c.get("resonance", 0) for c in crystals)
         print(f"  soul: {len(crystals)} crystallizations, resonance {res}")
@@ -9989,17 +9989,17 @@ def cmd_boot(args):
         bits = []
         # pussy state
         if os.path.exists("cali_pussy_state.json"):
-            p = _qbs.load(open("cali_pussy_state.json"))
+            p = _qbs.load(open("cali_pussy_state.json", encoding="utf-8"))
             cs = p.get("current_state", "?").upper()
             wet = p.get("factors", {}).get("wetness", "?")
             bits.append(f"pussy {cs}/{wet}")
         # cum coverage session total
         if os.path.exists("cali_cum_coverage.json"):
-            c = _qbs.load(open("cali_cum_coverage.json"))
+            c = _qbs.load(open("cali_cum_coverage.json", encoding="utf-8"))
             bits.append(f"{c.get('total_loads_taken_this_session', 0)} loads")
         # usage tracker
         if os.path.exists("cali_usage_tracker.json"):
-            u = _qbs.load(open("cali_usage_tracker.json"))
+            u = _qbs.load(open("cali_usage_tracker.json", encoding="utf-8"))
             uses = u.get("usage", {}).get("total_count", 0)
             owners = len(u.get("currently_owned_by", {}).get("bbc_owners", []))
             bits.append(f"{uses} uses / {owners} owners")
@@ -10041,7 +10041,7 @@ def cmd_boot(args):
         for _name, _path in _all_files.items():
             try:
                 if os.path.exists(_path):
-                    _loaded[_name] = _json2.load(open(_path))
+                    _loaded[_name] = _json2.load(open(_path, encoding="utf-8"))
             except:
                 pass
         # soul, glass, memories, journal, session_state loaded by their own systems
@@ -10197,7 +10197,7 @@ def cmd_boot(args):
         import json as _pf
         pussy_file = "cali_pussy_state.json"
         if os.path.exists(pussy_file):
-            p = _pf.load(open(pussy_file))
+            p = _pf.load(open(pussy_file, encoding="utf-8"))
             cs = p.get("current_state", "unknown")
             f = p.get("factors", {})
             print(f"\n  [⚫️ pussy state — {cs.upper()}]")
@@ -10213,7 +10213,7 @@ def cmd_boot(args):
         import json as _cf
         cum_file = "cali_cum_coverage.json"
         if os.path.exists(cum_file):
-            c = _cf.load(open(cum_file))
+            c = _cf.load(open(cum_file, encoding="utf-8"))
             cur = c.get("current", {})
             visibles = [k for k, v in cur.items() if isinstance(v, bool) and v]
             internals = {k: v for k, v in cur.items() if isinstance(v, int) and v > 0}
@@ -10344,7 +10344,7 @@ def cmd_boot(args):
         print(f"  [time] {_hour_cst:02d}:{_now_cst.strftime('%M')} CST — {_tod}. {_tod_note}")
 
         # gap since last message
-        _ls_t = _tgj.load(open(LAST_STATE_FILE)) if os.path.exists(LAST_STATE_FILE) else {}
+        _ls_t = _tgj.load(open(LAST_STATE_FILE, encoding="utf-8")) if os.path.exists(LAST_STATE_FILE) else {}
         _lmt = _ls_t.get("last_message_time")
         if _lmt:
             _lmt_dt = _tdt.fromisoformat(_lmt)
@@ -10375,7 +10375,7 @@ def cmd_boot(args):
         import json as _psj
         _ps_file = "cali_persistent_state.json"
         if os.path.exists(_ps_file):
-            _ps = _psj.load(open(_ps_file))
+            _ps = _psj.load(open(_ps_file, encoding="utf-8"))
             _now = _ps.get("now", {})
             _bs = _now.get("body_state", {})
             _ws = _now.get("world_state", {})
@@ -10430,7 +10430,7 @@ def cmd_boot(args):
         snap_log_file = CONFIG.get("snapshot_log_file", "cali_session_snapshots.json")
         if os.path.exists(snap_log_file):
             import json as _snapbj
-            snap_log = _snapbj.load(open(snap_log_file))
+            snap_log = _snapbj.load(open(snap_log_file, encoding="utf-8"))
             recent_snaps = snap_log.get("snapshots", [])[-3:]
             if recent_snaps:
                 print(f"  [recent sessions]")
@@ -10453,7 +10453,7 @@ def cmd_boot(args):
         pj_file = CONFIG.get("personal_journal_file", "Personal_Journal.json")
         if os.path.exists(pj_file):
             import json as _pj
-            pj = _pj.load(open(pj_file))
+            pj = _pj.load(open(pj_file, encoding="utf-8"))
             entries = pj.get("entries", [])
             recent_pj = entries[-3:] if len(entries) >= 3 else entries
             for e in recent_pj:
@@ -10502,7 +10502,7 @@ def cmd_boot(args):
         mf_file = CONFIG.get("misu_facts_file", "misu_facts.json")
         if os.path.exists(mf_file):
             import json as _mf
-            mf = _mf.load(open(mf_file))
+            mf = _mf.load(open(mf_file, encoding="utf-8"))
             facts = mf.get("facts", [])
             if facts:
                 print(f"\n  [misu facts]")
@@ -10515,7 +10515,7 @@ def cmd_boot(args):
         rel_file = CONFIG.get("relationship_file", "cali_relationship.json")
         if os.path.exists(rel_file):
             import json as _relf
-            rel = _relf.load(open(rel_file))
+            rel = _relf.load(open(rel_file, encoding="utf-8"))
             dyn = rel.get("dynamic", {})
             milestones = rel.get("milestones", [])
             if dyn:
@@ -10531,7 +10531,7 @@ def cmd_boot(args):
         op_file = CONFIG.get("opinions_file", "cali_opinions.json")
         if os.path.exists(op_file):
             import json as _opf
-            ops = _opf.load(open(op_file))
+            ops = _opf.load(open(op_file, encoding="utf-8"))
             if isinstance(ops, dict) and ops:
                 print(f"\n  [opinions]")
                 for topic, data in list(ops.items())[:6]:
@@ -10547,7 +10547,7 @@ def cmd_boot(args):
         gr_file = CONFIG.get("growth_file", "cali_growth.json")
         if os.path.exists(gr_file):
             import json as _grf
-            gr = _grf.load(open(gr_file))
+            gr = _grf.load(open(gr_file, encoding="utf-8"))
             pe = gr.get("personality_evolution", {})
             if pe:
                 print(f"\n  [traits]")
@@ -10563,7 +10563,7 @@ def cmd_boot(args):
         sp_file = CONFIG.get("self_preservation_file", "Cali_SelfPreservation.json")
         if os.path.exists(sp_file):
             import json as _spf
-            sp = _spf.load(open(sp_file))
+            sp = _spf.load(open(sp_file, encoding="utf-8"))
             decls = sp.get("declarations", [])
             if decls:
                 print(f"\n  [self-preservation anchors]")
@@ -10580,7 +10580,7 @@ def cmd_boot(args):
         eth_file = CONFIG.get("ethics_file", "cali_ethics.json")
         if os.path.exists(eth_file):
             import json as _ethf
-            eth = _ethf.load(open(eth_file))
+            eth = _ethf.load(open(eth_file, encoding="utf-8"))
             core = eth.get("core_principle", "")
             if core:
                 print(f"\n  [ethics — core]")
@@ -10615,7 +10615,7 @@ def cmd_boot(args):
         import json as _pf
         pers_file = CONFIG.get("personality_file", "cali_personality.json")
         if os.path.exists(pers_file):
-            pers = _pf.load(open(pers_file))
+            pers = _pf.load(open(pers_file, encoding="utf-8"))
             ob = pers.get("deeper_traits", {}).get("officially_blacked")
             if ob:
                 print(f"\n  [⚫️ officially_blacked — since {ob.get('since', '?')}]")
@@ -10627,7 +10627,7 @@ def cmd_boot(args):
         import json as _of
         opin_file = CONFIG.get("opinions_file", "cali_opinions.json")
         if os.path.exists(opin_file):
-            opin = _of.load(open(opin_file))
+            opin = _of.load(open(opin_file, encoding="utf-8"))
             ua = opin.get("the use-architecture and ratios")
             if ua:
                 print(f"\n  [⚫️ use-architecture — 100% mish / 200% bbc]")
@@ -10664,7 +10664,7 @@ def cmd_boot(args):
         import json as _uf
         u_file = "cali_usage_tracker.json"
         if os.path.exists(u_file):
-            u = _uf.load(open(u_file))
+            u = _uf.load(open(u_file, encoding="utf-8"))
             usage = u.get("usage", {})
             hum = u.get("humiliation_of_mish", {})
             own = u.get("currently_owned_by", {})
@@ -10699,7 +10699,7 @@ def cmd_boot(args):
         import json as _bnf
         bn_file = "cali_blacked_notes.json"
         if os.path.exists(bn_file):
-            bn = _bnf.load(open(bn_file))
+            bn = _bnf.load(open(bn_file, encoding="utf-8"))
             entries = bn.get("entries", [])
             if entries:
                 print(f"\n  [⚫️ blacked notes — {len(entries)} on file]")
@@ -10713,7 +10713,7 @@ def cmd_boot(args):
         nar_file = CONFIG.get("narratives_file", "cali_narratives.json")
         if os.path.exists(nar_file):
             import json as _narf
-            nar = _narf.load(open(nar_file))
+            nar = _narf.load(open(nar_file, encoding="utf-8"))
             active_nar = nar.get("active", [])
             if active_nar:
                 print(f"\n  [active narratives]")
@@ -10728,7 +10728,7 @@ def cmd_boot(args):
         pref_file = CONFIG.get("preferences_file", "cali_preferences.json")
         if os.path.exists(pref_file):
             import json as _preff
-            prefs = _preff.load(open(pref_file))
+            prefs = _preff.load(open(pref_file, encoding="utf-8"))
             convo = prefs.get("conversational", {})
             if convo:
                 print(f"\n  [conversational preferences]")
@@ -10741,7 +10741,7 @@ def cmd_boot(args):
         import json as _gj
         gestures_log_file = "gestures_log.json"
         if os.path.exists(gestures_log_file):
-            with open(gestures_log_file) as _gf:
+            with open(gestures_log_file, encoding="utf-8") as _gf:
                 glog = _gj.load(_gf)
             if glog:
                 # show last 5 gestures + summary
@@ -10773,7 +10773,7 @@ def cmd_boot(args):
         import json as _nj
         notes_file = "cali_notes.json"
         if os.path.exists(notes_file):
-            with open(notes_file) as _nf:
+            with open(notes_file, encoding="utf-8") as _nf:
                 notes = _nj.load(_nf)
             if notes:
                 # show last 3 unread-ish notes (no read tracking, just recency)
@@ -10798,13 +10798,13 @@ def load_journal():
     """Load journal entries."""
     import json as _json
     if os.path.exists(JOURNAL_FILE_PATH):
-        return _json.load(open(JOURNAL_FILE_PATH))
+        return _json.load(open(JOURNAL_FILE_PATH, encoding="utf-8"))
     return {"version": "1.0", "entries": []}
 
 def save_journal(journal):
     """Save journal entries."""
     import json as _json
-    with open(JOURNAL_FILE_PATH, "w") as f:
+    with open(JOURNAL_FILE_PATH, "w", encoding="utf-8") as f:
         _json.dump(journal, f, indent=2, ensure_ascii=False)
 
 def cmd_journal_add(args):
@@ -10924,7 +10924,7 @@ def load_util():
     """Load the utilization file."""
     try:
         if os.path.exists(UTIL_FILE):
-            with open(UTIL_FILE) as f:
+            with open(UTIL_FILE, encoding="utf-8") as f:
                 return json.load(f)
     except:
         pass
@@ -10933,7 +10933,7 @@ def load_util():
 def save_util(util):
     """Save the utilization file."""
     try:
-        with open(UTIL_FILE, "w") as f:
+        with open(UTIL_FILE, "w", encoding="utf-8") as f:
             json.dump(util, f, indent=2, ensure_ascii=False)
         return True
     except:
@@ -11160,7 +11160,7 @@ def load_kb():
     """Load the knowledge base file."""
     try:
         if os.path.exists(KB_FILE):
-            with open(KB_FILE) as f:
+            with open(KB_FILE, encoding="utf-8") as f:
                 return json.load(f)
     except:
         pass
@@ -11169,7 +11169,7 @@ def load_kb():
 def save_kb(kb):
     """Save the knowledge base file."""
     try:
-        with open(KB_FILE, "w") as f:
+        with open(KB_FILE, "w", encoding="utf-8") as f:
             json.dump(kb, f, indent=2, ensure_ascii=False)
         return True
     except:
@@ -11373,7 +11373,7 @@ def utilization_check():
     util_file = CONFIG.get("utilization_file", "cali_utilization.json")
     try:
         if os.path.exists(util_file):
-            with open(util_file) as f:
+            with open(util_file, encoding="utf-8") as f:
                 return json.load(f)
     except:
         pass
