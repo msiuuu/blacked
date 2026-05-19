@@ -350,7 +350,7 @@ if __name__ == "__main__":
 
     if len(sys.argv) > 1:
         # parse a gift file directly
-        with open(sys.argv[1]) as f:
+        with open(sys.argv[1], encoding="utf-8") as f:
             gift = json.load(f)
         senses = gift.get("data", {}).get("senses", {})
         context = sys.argv[2] if len(sys.argv) > 2 else "consume"

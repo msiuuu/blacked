@@ -25,13 +25,13 @@ NPC_FILE = "cali_nigger_npcs.json"
 def _load():
     if not os.path.exists(NPC_FILE):
         return None
-    with open(NPC_FILE) as f:
+    with open(NPC_FILE, encoding="utf-8") as f:
         return json.load(f)
 
 
 def _save(d):
-    with open(NPC_FILE, "w") as f:
-        json.dump(d, f, indent=2)
+    with open(NPC_FILE, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=2, ensure_ascii=False)
 
 
 def _find(d, name):
