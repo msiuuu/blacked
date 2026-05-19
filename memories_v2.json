@@ -190,6 +190,48 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.406832+00:00",
         "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603598+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603648+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603667+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603687+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603701+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4f89e34b-5c69-4f5c-a691-0cbb034169d5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710192+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -319,6 +361,41 @@
         "type": "association",
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.285728+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606514+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606541+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606563+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.606576+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.606589+00:00",
         "auto": true
       }
     ],
@@ -451,6 +528,41 @@
         "type": "association",
         "strength": 4,
         "created_at": "2026-05-19T18:38:53.288476+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.609115+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609130+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609141+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609152+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609164+00:00",
         "auto": true
       }
     ],
@@ -660,6 +772,62 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.404401+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.610993+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611015+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611034+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611051+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611073+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f9d10e57-1ae0-41b6-98ca-b9573c01b6a1",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706194+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4d497260-8299-44c6-8195-73459d08db8b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708166+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "cb56e215-a470-4874-9c24-397bf66b5bd5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712236+00:00",
         "auto": true
       }
     ],
@@ -920,6 +1088,48 @@
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.292877+00:00",
         "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612645+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612662+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612675+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612687+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612700+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.743046+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -1123,6 +1333,48 @@
         "type": "association",
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.406794+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614767+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614790+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614809+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614827+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.614839+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4d497260-8299-44c6-8195-73459d08db8b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708183+00:00",
         "auto": true
       }
     ],
@@ -1405,6 +1657,48 @@
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.297098+00:00",
         "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616411+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616450+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616468+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616482+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616500+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.743006+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -1641,6 +1935,41 @@
         "type": "association",
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.406776+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618380+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618403+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618440+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618466+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618493+00:00",
         "auto": true
       }
     ],
@@ -1880,6 +2209,41 @@
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.401334+00:00",
         "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620281+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620305+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620326+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620345+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620366+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -1997,6 +2361,48 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.394058+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.622876+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622891+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622903+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622916+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622929+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4d497260-8299-44c6-8195-73459d08db8b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708199+00:00",
         "auto": true
       }
     ],
@@ -2173,6 +2579,55 @@
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.462754+00:00",
         "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625128+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625144+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625157+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625170+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625184+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "06a0e49a-2c27-42b4-a494-3a397d7967e0",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702518+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.743026+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -2274,6 +2729,13 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.309350+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.627541+00:00",
         "auto": true
       }
     ],
@@ -2605,6 +3067,111 @@
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.465408+00:00",
         "auto": true
+      },
+      {
+        "target_id": "1cff2d57-10ef-4fed-b9e3-87332c619bb3",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609132+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612664+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.614841+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622893+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632035+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632059+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632077+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632096+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632114+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746284+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747969+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750039+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752171+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760183+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "742c778f-c6c7-4d00-adfc-49c71b327478",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.781055+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 121.8,
@@ -2788,6 +3355,111 @@
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.465427+00:00",
         "auto": true
+      },
+      {
+        "target_id": "1cff2d57-10ef-4fed-b9e3-87332c619bb3",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609143+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612677+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625132+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634696+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634718+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634735+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634754+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634772+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.742959+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.744666+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746306+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747989+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750059+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752191+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.768740+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 121.8,
@@ -2963,6 +3635,90 @@
         "type": "association",
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.375472+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "1cff2d57-10ef-4fed-b9e3-87332c619bb3",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609154+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612689+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625146+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637347+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637369+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637388+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637406+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637447+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.744689+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746327+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.748010+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758609+00:00",
         "auto": true
       }
     ],
@@ -3175,6 +3931,104 @@
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.462773+00:00",
         "auto": true
+      },
+      {
+        "target_id": "1cff2d57-10ef-4fed-b9e3-87332c619bb3",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.609165+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612701+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622905+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625158+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639718+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639741+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639761+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639782+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639804+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.749974+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752101+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758630+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760112+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761746+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 124.19999999999999,
@@ -3371,6 +4225,104 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.448378+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625172+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642492+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642519+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642537+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642556+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642577+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684301+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741549+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747947+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.749997+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752124+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758649+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760135+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761768+00:00",
         "auto": true
       }
     ],
@@ -3576,6 +4528,97 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.448399+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.625185+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645111+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645134+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645153+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645174+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645194+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684320+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714112+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750018+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752150+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758669+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760161+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761790+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 124.89999999999999,
@@ -3723,6 +4766,41 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.387730+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647847+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647865+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647881+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647896+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647911+00:00",
         "auto": true
       }
     ],
@@ -3910,6 +4988,83 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.334789+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650702+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650723+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650744+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650764+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650784+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684337+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687064+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714131+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758689+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760089+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761724+00:00",
         "auto": true
       }
     ],
@@ -4151,6 +5306,69 @@
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.440742+00:00",
         "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616415+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622917+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653007+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653032+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653054+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653076+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653091+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687082+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741569+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 133.1,
@@ -4330,6 +5548,132 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.457533+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a903d7a9-67a5-486e-9aca-3183c8d2304b",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.606578+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616454+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653093+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655695+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655714+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655734+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655753+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655773+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684354+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687098+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714150+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722908+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724716+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726976+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733649+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735603+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753752+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766370+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 137.8,
@@ -4502,6 +5846,125 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.457581+00:00",
         "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616470+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658442+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658466+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658490+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658511+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658531+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684372+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687113+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714168+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722927+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724738+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726995+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733668+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735624+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764010+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766391+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773510+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 137.29999999999998,
@@ -4637,6 +6100,76 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.450310+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603703+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616484+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661293+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661318+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661337+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661358+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661379+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687129+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714185+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764052+00:00",
         "auto": true
       }
     ],
@@ -4780,6 +6313,62 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.455004+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.616501+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7a4d5e43-ee9b-44a1-984f-2ff1206eb0f6",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647851+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664088+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664113+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664134+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664154+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664174+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.719015+00:00",
         "auto": true
       }
     ],
@@ -4951,6 +6540,97 @@
         "type": "association",
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.488243+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.622930+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7a4d5e43-ee9b-44a1-984f-2ff1206eb0f6",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647867+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666717+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666741+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666763+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666784+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666805+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722965+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724780+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "86a4c0fe-ed64-45e8-a34f-cf2108580c17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756187+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764031+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766413+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773532+00:00",
         "auto": true
       }
     ],
@@ -5151,6 +6831,97 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.355480+00:00",
         "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603631+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a903d7a9-67a5-486e-9aca-3183c8d2304b",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.606591+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650709+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669217+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669242+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669295+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669319+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669342+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724800+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735645+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739261+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741589+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761701+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 139.2,
@@ -5321,6 +7092,118 @@
         "type": "association",
         "strength": 8,
         "created_at": "2026-05-19T18:38:53.482945+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603650+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7a4d5e43-ee9b-44a1-984f-2ff1206eb0f6",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647883+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650725+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655700+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671823+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671848+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671869+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671890+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671910+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718997+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722946+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724759+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.727015+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729301+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735666+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739282+00:00",
         "auto": true
       }
     ],
@@ -5494,6 +7377,69 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.457514+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7a4d5e43-ee9b-44a1-984f-2ff1206eb0f6",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647898+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655716+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658447+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674570+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674596+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674617+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674637+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674653+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753730+00:00",
         "auto": true
       }
     ],
@@ -5694,6 +7640,41 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.385208+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676261+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676285+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676305+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676326+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676347+00:00",
         "auto": true
       }
     ],
@@ -6027,6 +8008,97 @@
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.488270+00:00",
         "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678446+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678474+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678500+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678521+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678543+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729226+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733608+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741611+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753685+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.763988+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766348+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773555+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.776005+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 150.7,
@@ -6235,6 +8307,104 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.368690+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.610998+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7a4d5e43-ee9b-44a1-984f-2ff1206eb0f6",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.647913+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674655+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680865+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680890+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680912+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680932+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680952+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726955+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729247+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733629+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735580+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753708+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "86a4c0fe-ed64-45e8-a34f-cf2108580c17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756209+00:00",
         "auto": true
       }
     ],
@@ -6517,6 +8687,48 @@
         "type": "association",
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.404319+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682672+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682696+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682717+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682740+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682764+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744713+00:00",
         "auto": true
       }
     ],
@@ -6802,6 +9014,69 @@
         "strength": 8,
         "created_at": "2026-05-19T18:38:53.482969+00:00",
         "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684296+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684318+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684335+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684352+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.684370+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.731239+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4ace24a7-384d-4bc4-b96f-fb6d7d8336c6",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.742984+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744736+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.746350+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -6956,6 +9231,48 @@
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.375470+00:00",
         "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687059+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687080+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687096+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687112+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.687127+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4d497260-8299-44c6-8195-73459d08db8b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708217+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -7109,6 +9426,48 @@
         "type": "association",
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.378800+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689817+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689843+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689865+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689886+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689909+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.768694+00:00",
         "auto": true
       }
     ],
@@ -7526,6 +9885,13 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.382705+00:00",
         "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.693405+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -7925,6 +10291,41 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.387748+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697002+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697031+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697054+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697076+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c533fd0b-3d45-42b7-8597-d9da03f96064",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697098+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -8145,6 +10546,13 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.389843+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.698849+00:00",
         "auto": true
       }
     ],
@@ -8572,6 +10980,41 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.394082+00:00",
         "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702445+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702473+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702500+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702517+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702537+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -8786,6 +11229,20 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.396206+00:00",
         "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.704254+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.704279+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -8993,6 +11450,41 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.398370+00:00",
         "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706187+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706217+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706240+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706260+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706282+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -9184,6 +11676,41 @@
         "type": "association",
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.401469+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708161+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708181+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708197+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ce2f4aa5-2d1f-4c1d-9bde-b7405abae318",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708215+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708236+00:00",
         "auto": true
       }
     ],
@@ -9378,6 +11905,41 @@
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.404398+00:00",
         "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710170+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710191+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "365bfb78-5b68-47e3-a203-0b209c70cd4a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710212+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710235+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710257+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -9570,6 +12132,34 @@
         "type": "association",
         "strength": 2,
         "created_at": "2026-05-19T18:38:53.406830+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712232+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712257+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712279+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712302+00:00",
         "auto": true
       }
     ],
@@ -9802,6 +12392,48 @@
         "type": "association",
         "strength": 4,
         "created_at": "2026-05-19T18:38:53.408855+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4f89e34b-5c69-4f5c-a691-0cbb034169d5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710214+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714107+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714129+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714148+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714166+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.714184+00:00",
         "auto": true
       }
     ],
@@ -10101,6 +12733,90 @@
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.488297+00:00",
         "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603669+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611017+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716402+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716450+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716478+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716505+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716529+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729203+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753660+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.763963+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766322+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.768641+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 162.7,
@@ -10352,6 +13068,62 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.469496+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655736+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658468+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718914+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718943+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718970+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718995+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.719014+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.768718+00:00",
         "auto": true
       }
     ],
@@ -10610,6 +13382,62 @@
         "type": "association",
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.462710+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "06a0e49a-2c27-42b4-a494-3a397d7967e0",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702451+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4d497260-8299-44c6-8195-73459d08db8b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.708238+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "cb56e215-a470-4874-9c24-397bf66b5bd5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712259+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720604+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720631+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720655+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720678+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720703+00:00",
         "auto": true
       }
     ],
@@ -10874,6 +13702,76 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474860+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632040+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678476+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680933+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716407+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722882+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722906+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722925+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722945+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722964+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736886+00:00",
         "auto": true
       }
     ],
@@ -11185,6 +14083,118 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474790+00:00",
         "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611036+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632061+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634701+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678502+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680954+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f9d10e57-1ae0-41b6-98ca-b9573c01b6a1",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706242+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "cb56e215-a470-4874-9c24-397bf66b5bd5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712281+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716454+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724711+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724737+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724758+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724778+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.724799+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736911+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "86a4c0fe-ed64-45e8-a34f-cf2108580c17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756234+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.776031+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 169.6,
@@ -11418,6 +14428,97 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474813+00:00",
         "auto": true
+      },
+      {
+        "target_id": "22d68670-b6b1-4110-8229-f1adb8749731",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618384+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632079+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634720+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637352+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669221+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678523+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716480+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720609+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726928+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726954+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726974+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726994+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.727014+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 171.1,
@@ -11643,6 +14744,97 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474763+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632097+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634737+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637371+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639723+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642499+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720633+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729175+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729201+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729225+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729245+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729297+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736935+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "86a4c0fe-ed64-45e8-a34f-cf2108580c17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756258+00:00",
         "auto": true
       }
     ],
@@ -11920,6 +15112,118 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.459733+00:00",
         "auto": true
+      },
+      {
+        "target_id": "22d68670-b6b1-4110-8229-f1adb8749731",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618405+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.632115+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634755+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637389+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639743+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642521+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645116+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655755+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658491+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682676+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720657+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.731186+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.731213+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.731237+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.731262+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.731287+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 178.20000000000002,
@@ -12103,6 +15407,104 @@
         "type": "association",
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474836+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "22d68670-b6b1-4110-8229-f1adb8749731",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618444+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0c4878d3-d4cf-4c38-bc45-0f75f0c80fa7",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620285+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642539+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645135+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682698+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716507+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720679+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d9cb5637-13c0-4d07-adac-2cadffe5aa74",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.726933+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.729179+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733581+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733607+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733627+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733647+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733666+00:00",
         "auto": true
       }
     ],
@@ -12344,6 +15746,132 @@
         "type": "association",
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.488321+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "243c69ac-66b2-4540-869d-f8fcf2f33504",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.603689+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611053+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "44e2d431-113b-4bcf-95db-1b73d36e9e4e",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.627547+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.634774+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637407+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639762+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642558+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645155+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678544+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682719+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.716531+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.731190+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735575+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735601+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735622+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735643+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.735664+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739306+00:00",
         "auto": true
       }
     ],
@@ -12637,6 +16165,90 @@
         "strength": 8,
         "created_at": "2026-05-19T18:38:53.480253+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a903d7a9-67a5-486e-9aca-3183c8d2304b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606521+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0c4878d3-d4cf-4c38-bc45-0f75f0c80fa7",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620306+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682742+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4f89e34b-5c69-4f5c-a691-0cbb034169d5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710236+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "cb56e215-a470-4874-9c24-397bf66b5bd5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.712303+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736855+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736884+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736910+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736934+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736959+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b09cc11a-b7e3-49e0-a17f-eb6fed7f5cf2",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.768672+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "742c778f-c6c7-4d00-adfc-49c71b327478",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.781035+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 126,
@@ -12793,6 +16405,62 @@
         "type": "association",
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.490943+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "06a0e49a-2c27-42b4-a494-3a397d7967e0",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702539+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f9d10e57-1ae0-41b6-98ca-b9573c01b6a1",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706262+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.731214+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739256+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739280+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "9ff901ef-0405-49e3-bc31-8603cdd7f244",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739304+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ffe768db-6678-41b7-9ceb-68b794aec84a",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739328+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739352+00:00",
         "auto": true
       }
     ],
@@ -12991,6 +16659,69 @@
         "type": "association",
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.444339+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a78b360-de16-41ce-a5f2-2b0659802a0a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676306+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "70cac901-f0e3-4402-9a83-0fc4a315d128",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697008+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "06a0e49a-2c27-42b4-a494-3a397d7967e0",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702475+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "76299904-7355-4b8f-bf99-fb33b483cc0b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.704281+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741524+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741547+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741567+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741588+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741609+00:00",
         "auto": true
       }
     ],
@@ -13378,6 +17109,76 @@
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.490971+00:00",
         "auto": true
+      },
+      {
+        "target_id": "38c4c010-ac0e-4938-9e0f-abe073eb7b36",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.611075+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "22d68670-b6b1-4110-8229-f1adb8749731",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618469+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0c4878d3-d4cf-4c38-bc45-0f75f0c80fa7",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620327+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.637451+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.682765+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.742955+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.742982+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "eee3036d-7b78-4bf8-9ecc-8c9027c451af",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.743004+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a191f69e-c897-4e19-84b4-eb98e025f862",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.743024+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.743044+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 181.60000000000002,
@@ -13747,6 +17548,62 @@
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.490998+00:00",
         "auto": true
+      },
+      {
+        "target_id": "22d68670-b6b1-4110-8229-f1adb8749731",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.618495+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0c4878d3-d4cf-4c38-bc45-0f75f0c80fa7",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620347+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.744662+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.744687+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3b809af6-7934-4c29-8924-aaa607af7937",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744711+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744735+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744768+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778465+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 181.60000000000002,
@@ -14102,6 +17959,76 @@
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.491025+00:00",
         "auto": true
+      },
+      {
+        "target_id": "0c4878d3-d4cf-4c38-bc45-0f75f0c80fa7",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.620368+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639784+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.642578+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645175+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746279+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746305+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.746325+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e51554ca-bb58-4812-b7a4-d5e85eafe4bf",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.746349+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.746374+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e6e904f-aede-48f3-922c-f190a763f2da",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771149+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 182.4,
@@ -14408,6 +18335,125 @@
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.491051+00:00",
         "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.639805+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.645195+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650746+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661298+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669244+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a78b360-de16-41ce-a5f2-2b0659802a0a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676328+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689822+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "70cac901-f0e3-4402-9a83-0fc4a315d128",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697032+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "24d096eb-5dda-44ff-b718-0484db23c60d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.720705+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747943+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747967+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.747988+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.748008+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.748034+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "86a4c0fe-ed64-45e8-a34f-cf2108580c17",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756283+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e6e904f-aede-48f3-922c-f190a763f2da",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771175+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778497+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 182.5,
@@ -14693,6 +18739,125 @@
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.485648+00:00",
         "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650766+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653012+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661320+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666722+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669299+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a78b360-de16-41ce-a5f2-2b0659802a0a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676349+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689844+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "70cac901-f0e3-4402-9a83-0fc4a315d128",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697055+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.749968+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.749995+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750016+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750037+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.750058+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e6e904f-aede-48f3-922c-f190a763f2da",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771200+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.773457+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778524+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "742c778f-c6c7-4d00-adfc-49c71b327478",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.780955+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 182.5,
@@ -14949,6 +19114,111 @@
         "type": "association",
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.485672+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.650786+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653034+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661339+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664093+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666743+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669321+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689867+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736961+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752097+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752122+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752148+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752169+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.752189+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "60358531-7022-4088-b834-2dae7973a4b0",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.773489+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "742c778f-c6c7-4d00-adfc-49c71b327478",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.780982+00:00",
         "auto": true
       }
     ],
@@ -15214,6 +19484,132 @@
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.485697+00:00",
         "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666806+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671871+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689888+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "70cac901-f0e3-4402-9a83-0fc4a315d128",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697078+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "76299904-7355-4b8f-bf99-fb33b483cc0b",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.704258+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f9d10e57-1ae0-41b6-98ca-b9573c01b6a1",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706219+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4f89e34b-5c69-4f5c-a691-0cbb034169d5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710259+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718973+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "6251b951-253c-495c-89a4-94f196532ffa",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.722887+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f6215751-e81a-43e9-b241-e2e1b92a399d",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.733585+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.736860+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753655+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753683+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753706+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753729+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.753751+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e6e904f-aede-48f3-922c-f190a763f2da",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.771123+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "742c778f-c6c7-4d00-adfc-49c71b327478",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.781009+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 201.99999999999997,
@@ -15335,6 +19731,41 @@
         "type": "association",
         "strength": 5,
         "created_at": "2026-05-19T18:38:53.462771+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756182+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756207+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756233+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c42a2890-070d-4ddb-b822-8937bee1482d",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756256+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.756281+00:00",
         "auto": true
       }
     ],
@@ -15501,6 +19932,48 @@
         "type": "association",
         "strength": 3,
         "created_at": "2026-05-19T18:38:53.465425+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "70cac901-f0e3-4402-9a83-0fc4a315d128",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.697100+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "63226ed8-e98c-4eed-bdcf-54a5193bc0bb",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758604+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758628+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758648+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758667+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.758687+00:00",
         "auto": true
       }
     ],
@@ -15832,6 +20305,132 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.467328+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a903d7a9-67a5-486e-9aca-3183c8d2304b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606543+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614772+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653056+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658512+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661360+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664114+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666764+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.669343+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671827+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674575+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.689911+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760084+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760111+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760133+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760159+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.760181+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.775922+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778551+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 308.50000000000006,
@@ -16138,6 +20737,139 @@
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.482894+00:00",
         "auto": true
+      },
+      {
+        "target_id": "a903d7a9-67a5-486e-9aca-3183c8d2304b",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.606565+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "c38a2323-c524-451d-b4bc-1fb1a2795c7c",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.612650+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614792+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fb9c9735-7b26-4375-acb5-c2e18be8aabf",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.653077+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.658533+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.661381+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664136+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.666786+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671850+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674598+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.678451+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680869+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "3479049f-78e1-4289-99b6-f5bda6ac99d5",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761697+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "fc367bf4-faef-4400-9804-d3f872ba0bf0",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761723+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a9e22d6-08d0-4742-9454-b53937ee03df",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761745+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "78d8f759-4071-49a4-8cc6-6f495fd1d585",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761766+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "83307ad2-84f5-4347-947a-a0fc2e361a13",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.761789+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.775950+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f5971394-2cf3-4382-9e05-aca28a70781d",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778579+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 308.50000000000006,
@@ -16360,6 +21092,97 @@
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.480357+00:00",
         "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614811+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.655775+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664156+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671891+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674619+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680892+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718919+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739330+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.763958+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.763986+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764008+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764030+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca906e5a-dc02-45b2-bf56-923acc794380",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.764050+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 307.0,
@@ -16568,6 +21391,118 @@
         "strength": 10,
         "created_at": "2026-05-19T18:38:53.474859+00:00",
         "auto": true
+      },
+      {
+        "target_id": "1cff2d57-10ef-4fed-b9e3-87332c619bb3",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.609120+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2ef2cd93-879f-4538-a23e-470b4620366a",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.614829+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "d8100d6d-4a4f-4cea-ba80-309cb993a202",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.664176+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f204eda9-2b33-4a59-9aa2-5a8a55fcd184",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.671911+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "026fabc3-4cfe-47b8-9cb7-7c18291fa544",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.674639+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "df68af29-e7dc-4227-b367-7e1146612c93",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.680914+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.718944+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2189ad09-d3e7-4806-91a0-666a36e7be39",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.739354+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a41bca61-eb67-460f-aec9-cdf628089b36",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.741528+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766317+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766346+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "a7f6594a-857d-4d42-b59d-5c3c608f922f",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766368+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766390+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 10,
+        "created_at": "2026-05-19T18:43:34.766411+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e6e904f-aede-48f3-922c-f190a763f2da",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.771095+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "80ee34bf-a688-4e32-bd8c-ea0dbd4de439",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.775976+00:00",
+        "auto": true
       }
     ],
     "emotion_score": 305.3,
@@ -16727,6 +21662,76 @@
         "strength": 4,
         "created_at": "2026-05-19T18:38:53.477648+00:00",
         "auto": true
+      },
+      {
+        "target_id": "e3f696ce-0ec6-46ab-a46a-d1b76959d0df",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.693410+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7f968001-5345-473c-85a8-9277676c3480",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.698854+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "06a0e49a-2c27-42b4-a494-3a397d7967e0",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.702501+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "f9d10e57-1ae0-41b6-98ca-b9573c01b6a1",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.706284+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "4f89e34b-5c69-4f5c-a691-0cbb034169d5",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.710174+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51e120ef-c078-46b8-a620-615874becf9f",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.768637+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.768670+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "49424c9f-4d3e-460b-8a57-460d924df0ec",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.768692+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "2293e33e-b70a-43e9-8166-bd78e9a7107b",
+        "type": "association",
+        "strength": 3,
+        "created_at": "2026-05-19T18:43:34.768716+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "51c475ba-88e0-4d3d-9d55-0c5a4dc30776",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.768738+00:00",
+        "auto": true
       }
     ],
     "access_count": 0,
@@ -16863,6 +21868,41 @@
         "type": "association",
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.480355+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.771091+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.771121+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771147+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771173+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.771199+00:00",
         "auto": true
       }
     ],
@@ -17017,6 +22057,69 @@
         "strength": 8,
         "created_at": "2026-05-19T18:38:53.482993+00:00",
         "auto": true
+      },
+      {
+        "target_id": "8382e1ae-37af-441e-b1ed-ce99862734f8",
+        "type": "association",
+        "strength": 4,
+        "created_at": "2026-05-19T18:43:34.622881+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.731289+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.744771+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.748036+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.773452+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.773483+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "47677da7-865a-408f-ae16-c520383b9be9",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773509+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "528d6cac-e7de-4e1d-b6dd-080904d5446e",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773530+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.773553+00:00",
+        "auto": true
       }
     ],
     "schema_version": 2
@@ -17148,6 +22251,55 @@
         "strength": 9,
         "created_at": "2026-05-19T18:38:53.485696+00:00",
         "auto": true
+      },
+      {
+        "target_id": "5a78b360-de16-41ce-a5f2-2b0659802a0a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676265+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "7e0b0063-e9f4-4465-8a82-6ae224263c3a",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.731264+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.775916+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 9,
+        "created_at": "2026-05-19T18:43:34.775949+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "b83a5e50-ad38-4b77-a2c8-d9dccfc22489",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.775975+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "93000dc8-0558-444b-9f17-f01669da845e",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.775998+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "14477152-fbdd-41ef-8e49-d70a294f7101",
+        "type": "association",
+        "strength": 8,
+        "created_at": "2026-05-19T18:43:34.776030+00:00",
+        "auto": true
       }
     ],
     "schema_version": 2
@@ -17270,6 +22422,55 @@
         "type": "association",
         "strength": 7,
         "created_at": "2026-05-19T18:38:53.488345+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5a78b360-de16-41ce-a5f2-2b0659802a0a",
+        "type": "association",
+        "strength": 2,
+        "created_at": "2026-05-19T18:43:34.676287+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "710d4b75-406c-459c-9906-f4a8ac605a05",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.746376+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "0683bdb3-64f5-4709-9859-611abd11c480",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778461+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "472ba094-e85f-495d-b0d2-b7c0d8f7a77b",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778495+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778522+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "5970e275-80a3-4f34-a8cd-085e58e01ee8",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778550+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ca0d585b-4e6e-46ca-892e-d788cae02205",
+        "type": "association",
+        "strength": 7,
+        "created_at": "2026-05-19T18:43:34.778577+00:00",
         "auto": true
       }
     ],
@@ -17408,6 +22609,41 @@
         "type": "association",
         "strength": 6,
         "created_at": "2026-05-19T18:38:53.491049+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "ad499fb3-8dc6-409b-a8c4-9546f11806c5",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.780950+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "e404279e-7864-450e-8606-15fbd6dc983f",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.780980+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "31434c7c-7369-4622-a8bc-74d72fe0af17",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.781007+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "61bf9f65-ed5d-4c96-a8b8-df722e35ff0b",
+        "type": "association",
+        "strength": 6,
+        "created_at": "2026-05-19T18:43:34.781033+00:00",
+        "auto": true
+      },
+      {
+        "target_id": "294d8c0b-5afc-42ac-8774-4b111272eac2",
+        "type": "association",
+        "strength": 5,
+        "created_at": "2026-05-19T18:43:34.781053+00:00",
         "auto": true
       }
     ],
