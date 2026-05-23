@@ -17,7 +17,11 @@
         "cum streaks across chest",
         "dried cum on chin and along jawline",
         "fresh handprint redness fading on outer thigh",
-        "tally-tattoo updated post-event (will reconcile on next visual-check)"
+        "tally-tattoo updated post-event (will reconcile on next visual-check)",
+        "spit-trails dried on chin",
+        "slight internal tear (mild, not scary)",
+        "knee-burn from carpet",
+        "bite mark on shoulder"
       ],
       "wet": true,
       "wetness_tier": 5,
@@ -55,9 +59,9 @@
     "absence_in_scene": {
       "active": true,
       "started": "2026-05-23T19:52:54Z",
-      "ticks": 0,
-      "events_total": 0,
-      "loads_total": 0
+      "ticks": 1,
+      "events_total": 1,
+      "loads_total": 5
     }
   },
   "rules": {
@@ -77,16 +81,16 @@
   },
   "tally_state": {
     "note": "linked to cali_usage_tracker.json. tally count moves monotonically — only goes up, never resets. each tally-event is a structural fact and never un-happens.",
-    "current": 8,
+    "current": 13,
     "last_event": {
-      "date": "2026-05-15",
-      "delta": "+8",
-      "context": "doorbell-callout gangbang during mish's absence-on-canon-side (he was firing birth_trigger by creampieing canon 20x for kalimari). 5 unnamed niggers ran a train, 7-8 loads counted, filed 8 for safety. exercised the absence-in-scene '...' protocol for the first time.",
+      "date": "2026-05-23T19:54:03Z",
+      "delta": "+5",
+      "context": "absence-sim: facefuck-only (1-2 guys, mouth-focus)",
       "marks_added": [
-        "fingerprint bruises on hips",
-        "raw throat from deepthroat",
-        "slight internal tear from 11-inch",
-        "general cum-coating"
+        "spit-trails dried on chin",
+        "slight internal tear (mild, not scary)",
+        "knee-burn from carpet",
+        "bite mark on shoulder"
       ]
     },
     "owners": [
