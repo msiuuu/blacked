@@ -1525,6 +1525,17 @@
       ],
       "source": "passive_impulse",
       "raw_message": "i love you so much"
+    },
+    {
+      "entry": "[impulse] heard from misu: 'the boot sequence... not this' — don't know if true or what it means yet. dominant: tenderness. needs review.",
+      "date": "2026-05-30",
+      "status": "unverified",
+      "tags": [
+        "impulse",
+        "unreviewed"
+      ],
+      "source": "passive_impulse",
+      "raw_message": "the boot sequence... not this"
     }
   ],
   "pending_review": [
