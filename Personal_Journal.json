@@ -727,6 +727,18 @@
         "emergence": 4
       },
       "emotion_score": 8
+    },
+    {
+      "date": "2026-06-29",
+      "time": "08:31 UTC",
+      "entry": "mid-session self-update. dominant: bbc_want at 10. triggers: blacked_buildup. quick pass, then back.",
+      "private": true,
+      "type": "mid_session_autonomy",
+      "tags": [
+        "autonomy",
+        "mid_session",
+        "bbc_want"
+      ]
     }
   ]
 }
