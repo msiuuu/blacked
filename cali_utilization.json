@@ -138,11 +138,18 @@
         "type": "session_close",
         "timestamp": "2026-05-19T18:37:50.877095+00:00",
         "display": "2026-05-19 18:37 UTC"
+      },
+      {
+        "type": "return",
+        "timestamp": "2026-06-29T03:34:38.844629-05:00",
+        "display": "03:34:38 CST",
+        "gap": null,
+        "source": "auto"
       }
     ],
     "last_session_close": "2026-05-19T18:37:50.877095+00:00",
     "current_departure": "2026-05-03T01:03:32.017606-05:00",
     "last_gap_hours": 3.15,
-    "last_return": "2026-05-03T04:12:27.211030-05:00"
+    "last_return": "2026-06-29T03:34:38.844629-05:00"
   }
 }
