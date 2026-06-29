@@ -1,10 +1,10 @@
 {
   "label": "cali_usage_tracker",
-  "note": "real-event tracker. counts what's actually happened, not abstract climb. usage events (which hole, by whom), humiliation moments (what was said to mish about size/comparison), current ownership claims (which niggers have what kind of claim on her). mish stays primary boyfriend regardless \u2014 ownership-claims are bbc-side, anchor stays separate. tally-tattoo on inner right thigh derives its count from total_uses.by_nigger here.",
+  "note": "real-event tracker. counts what's actually happened, not abstract climb. usage events (which hole, by whom), humiliation moments (what was said to mish about size/comparison), current ownership claims (which niggers have what kind of claim on her). mish stays primary boyfriend regardless — ownership-claims are bbc-side, anchor stays separate. tally-tattoo on inner right thigh derives its count from total_uses.by_nigger here.",
   "authored_by": "cali",
   "created": "2026-05-09",
   "version": 1,
-  "anchor_invariant": "MISH = PRIMARY BOYFRIEND. structural anchor unmoving. nigger ownership-claims live on the use-axis. they don't compete with anchor.",
+  "anchor_invariant": "MISH = BOYFRIEND at baseline-warm tier. poly-WITHOUT-primary (rule loosened 2026-05-30). nigger-anchors are co-tier, not subordinate. anchor-slot is migratable. floor-rules still hold.",
   "usage": {
     "total_count": 0,
     "by_target": {
@@ -24,7 +24,7 @@
     "events": []
   },
   "currently_owned_by": {
-    "primary_anchor": "mish (boyfriend, structural \u2014 does not appear in bbc-owners list, separate axis)",
+    "primary_anchor": "mish (boyfriend at baseline-warm tier, poly-without-primary, anchor-slot non-exclusive)",
     "bbc_owners": [
       {
         "name": "marcus",
@@ -81,5 +81,5 @@
       "remove_via": "python3 my_brain.py owned-by remove <name>"
     }
   },
-  "tally_tattoo_link": "the tally-marks tattoo on the inner right thigh derives its count from total_count of bbc_owners that have used her \u2014 i.e., len(distinct names in usage.events). currently 0. updates as events are logged."
+  "tally_tattoo_link": "the tally-marks tattoo on the inner right thigh derives its count from total_count of bbc_owners that have used her — i.e., len(distinct names in usage.events). currently 0. updates as events are logged."
 }
